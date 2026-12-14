@@ -1,31 +1,1219 @@
 {
- "format": 7,
- "dataVersion": 24,
- "date": "2026-11-28",
+ "format": 8,
+ "dataVersion": 25,
+ "date": "2026-12-14",
  "passives": 166,
- "fixes": 263,
+ "fixes": 442,
  "files": {
-  "passives.json": "8972465a9efd4693d1f3a962a3e183dfeb810d578ade85d28e4c5b7997db1f3f",
-  "skill-fixes.json": "8f5bfe9b318eacef24935cddb8597d057feb08153144b463068631f7374566ee"
+  "passives.json": "df6aea7a29d41b6bd01f881ab1d600b34b42c8a0dc34a9e87ed84a5a580d02c8",
+  "skill-fixes.json": "44c47e791158d25fb701254f7c71cca8eddde3778d4d24522dac3ac619fed254"
  },
  "changes": [
   {
-   "id": 3461,
-   "kind": "passive",
+   "id": 3214,
+   "kind": "fix",
    "change": "new",
+   "monster": "Aaliyah (agua)"
+  },
+  {
+   "id": 2006,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Abellio (agua)"
+  },
+  {
+   "id": 2016,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Abellio (agua)"
+  },
+  {
+   "id": 2125,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Abigail (agua)"
+  },
+  {
+   "id": 1409,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Adrian (fuego)"
+  },
+  {
+   "id": 3571,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Altaïr (luz)"
+  },
+  {
+   "id": 484,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Anduril (viento)"
+  },
+  {
+   "id": 3456,
+   "kind": "fix",
+   "change": "updated",
    "monster": "Angela (viento)"
   },
   {
-   "id": 3215,
-   "kind": "passive",
-   "change": "new",
-   "monster": "Nora (fuego)"
+   "id": 5066,
+   "kind": "fix",
+   "change": "updated",
+   "monster": "Aragorn (oscuridad)"
   },
   {
-   "id": 3394,
-   "kind": "passive",
+   "id": 1028,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Ariel (agua)"
+  },
+  {
+   "id": 704,
+   "kind": "fix",
+   "change": "updated",
+   "monster": "Arnold (fuego)"
+  },
+  {
+   "id": 694,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Arnold (fuego)"
+  },
+  {
+   "id": 1112,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Asima (luz)"
+  },
+  {
+   "id": 4051,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Baretta (fuego)"
+  },
+  {
+   "id": 3593,
+   "kind": "fix",
+   "change": "updated",
+   "monster": "Bayek (Agua)"
+  },
+  {
+   "id": 3596,
+   "kind": "fix",
+   "change": "updated",
+   "monster": "Bayek (Luz)"
+  },
+  {
+   "id": 2422,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Beast Rider (agua)"
+  },
+  {
+   "id": 2427,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Beast Rider (agua)"
+  },
+  {
+   "id": 2423,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Beast Rider (fuego)"
+  },
+  {
+   "id": 2428,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Beast Rider (fuego)"
+  },
+  {
+   "id": 2425,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Beast Rider (luz)"
+  },
+  {
+   "id": 2430,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Beast Rider (luz)"
+  },
+  {
+   "id": 2426,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Beast Rider (oscuridad)"
+  },
+  {
+   "id": 2431,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Beast Rider (oscuridad)"
+  },
+  {
+   "id": 2424,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Beast Rider (viento)"
+  },
+  {
+   "id": 2429,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Beast Rider (viento)"
+  },
+  {
+   "id": 2124,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Bella (oscuridad)"
+  },
+  {
+   "id": 2221,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Belladeon (luz, 2.º despertar)"
+  },
+  {
+   "id": 728,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Bering (oscuridad)"
+  },
+  {
+   "id": 2813,
+   "kind": "fix",
+   "change": "updated",
+   "monster": "Bernadotte (fuego)"
+  },
+  {
+   "id": 1109,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Beth (agua)"
+  },
+  {
+   "id": 1210,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Brandia (fuego)"
+  },
+  {
+   "id": 4254,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Celestara (oscuridad)"
+  },
+  {
+   "id": 265,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Ceres (fuego)"
+  },
+  {
+   "id": 3770,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Chakra (viento)"
+  },
+  {
+   "id": 3790,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Chakra (viento)"
+  },
+  {
+   "id": 3487,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Chamomile (viento)"
+  },
+  {
+   "id": 382,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Chloe (fuego)"
+  },
+  {
+   "id": 2122,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Christina (viento)"
+  },
+  {
+   "id": 134,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Cogma (fuego)"
+  },
+  {
+   "id": 707,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Conrad (luz)"
+  },
+  {
+   "id": 2823,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Craig (luz)"
+  },
+  {
+   "id": 3183,
+   "kind": "fix",
+   "change": "updated",
+   "monster": "Craka / Hell Lady (oscuridad)"
+  },
+  {
+   "id": 4923,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Daimon (fuego)"
+  },
+  {
+   "id": 3155,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Daniel (luz)"
+  },
+  {
+   "id": 209,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Darion (luz)"
+  },
+  {
+   "id": 3259,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Deborah (oscuridad)"
+  },
+  {
+   "id": 2709,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Dongbaek (luz)"
+  },
+  {
+   "id": 727,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Dover (luz)"
+  },
+  {
+   "id": 4480,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Drakar (oscuridad)"
+  },
+  {
+   "id": 1996,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Druid (agua)"
+  },
+  {
+   "id": 2000,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Druid (oscuridad)"
+  },
+  {
+   "id": 1998,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Druid (viento)"
+  },
+  {
+   "id": 4963,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Duke (agua)"
+  },
+  {
+   "id": 4967,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Duke (oscuridad)"
+  },
+  {
+   "id": 2138,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Eirgar (oscuridad)"
+  },
+  {
+   "id": 3106,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Ellena (agua, 2.º despertar)"
+  },
+  {
+   "id": 2128,
+   "kind": "fix",
+   "change": "updated",
+   "monster": "Emily (luz)"
+  },
+  {
+   "id": 4251,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Enshia (fuego)"
+  },
+  {
+   "id": 3418,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Espresso Cookie (agua)"
+  },
+  {
+   "id": 3422,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Espresso Cookie (oscuridad)"
+  },
+  {
+   "id": 3420,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Espresso Cookie (viento)"
+  },
+  {
+   "id": 857,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Eva (luz)"
+  },
+  {
+   "id": 3578,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Ezio (agua)"
+  },
+  {
+   "id": 3581,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Ezio (luz)"
+  },
+  {
+   "id": 560,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Fami (luz)"
+  },
+  {
+   "id": 1989,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Felleria (luz)"
+  },
+  {
+   "id": 712,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Figaro (luz)"
+  },
+  {
+   "id": 3676,
+   "kind": "fix",
+   "change": "updated",
+   "monster": "Frederic (luz)"
+  },
+  {
+   "id": 3498,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Fudge (luz)"
+  },
+  {
+   "id": 865,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Galleon (agua)"
+  },
+  {
+   "id": 5139,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Gamir (viento, 2.º despertar)"
+  },
+  {
+   "id": 3495,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Ganache (agua)"
+  },
+  {
+   "id": 4101,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Geralt (oscuridad)"
+  },
+  {
+   "id": 3299,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Gina (oscuridad, 2.º despertar)"
+  },
+  {
+   "id": 3473,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Giselle (oscuridad)"
+  },
+  {
+   "id": 837,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Guillaume (oscuridad)"
+  },
+  {
+   "id": 840,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Guillaume (oscuridad)"
+  },
+  {
+   "id": 3100,
+   "kind": "fix",
+   "change": "updated",
+   "monster": "Haegang (agua)"
+  },
+  {
+   "id": 314,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Hanra (oscuridad)"
+  },
+  {
+   "id": 3408,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Hollyberry Cookie (fuego)"
+  },
+  {
+   "id": 2707,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Hongyeon (fuego)"
+  },
+  {
+   "id": 887,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Hwa (fuego)"
+  },
+  {
+   "id": 4670,
+   "kind": "fix",
+   "change": "updated",
+   "monster": "Hyllus (luz)"
+  },
+  {
+   "id": 3686,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Ian (luz)"
+  },
+  {
+   "id": 983,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Icares (oscuridad)"
+  },
+  {
+   "id": 1485,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Iona (luz)"
+  },
+  {
+   "id": 938,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Izaria (agua)"
+  },
+  {
+   "id": 942,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Izaria (agua)"
+  },
+  {
+   "id": 834,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Jean (fuego)"
+  },
+  {
+   "id": 4240,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Johanna (agua)"
+  },
+  {
+   "id": 3153,
+   "kind": "fix",
+   "change": "new",
+   "monster": "John (fuego)"
+  },
+  {
+   "id": 709,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Jojo (fuego)"
+  },
+  {
+   "id": 1471,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Julianne (luz)"
+  },
+  {
+   "id": 836,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Julien (viento)"
+  },
+  {
+   "id": 841,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Julien (viento)"
+  },
+  {
+   "id": 3115,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Jumaline (oscuridad, 2.º despertar)"
+  },
+  {
+   "id": 1540,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Jun (fuego)"
+  },
+  {
+   "id": 2649,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Kahn (agua, 2.º despertar)"
+  },
+  {
+   "id": 3276,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Kai'en (fuego, 2.º despertar)"
+  },
+  {
+   "id": 207,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Kai'en (fuego)"
+  },
+  {
+   "id": 1531,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Kaito (viento)"
+  },
+  {
+   "id": 804,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Kamiya (oscuridad)"
+  },
+  {
+   "id": 1299,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Karl (oscuridad)"
+  },
+  {
+   "id": 2821,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Karnal (fuego)"
+  },
+  {
+   "id": 3609,
+   "kind": "fix",
+   "change": "updated",
+   "monster": "Kassandra (fuego)"
+  },
+  {
+   "id": 3612,
+   "kind": "fix",
+   "change": "updated",
+   "monster": "Kassandra (oscuridad)"
+  },
+  {
+   "id": 3610,
+   "kind": "fix",
+   "change": "updated",
+   "monster": "Kassandra (viento)"
+  },
+  {
+   "id": 1532,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Kaz (agua)"
+  },
+  {
+   "id": 1038,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Kumar (fuego)"
+  },
+  {
+   "id": 256,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Kunda (agua)"
+  },
+  {
+   "id": 1169,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Laima (luz)"
+  },
+  {
+   "id": 2985,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Lala and Friends (fuego, 2.º despertar)"
+  },
+  {
+   "id": 3489,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Lavender (oscuridad)"
+  },
+  {
+   "id": 759,
+   "kind": "fix",
+   "change": "updated",
+   "monster": "Lich / Antares (fuego)"
+  },
+  {
+   "id": 760,
+   "kind": "fix",
+   "change": "updated",
+   "monster": "Lich / Halphas (luz)"
+  },
+  {
+   "id": 3683,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Lionel (agua)"
+  },
+  {
+   "id": 3688,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Lionel (agua)"
+  },
+  {
+   "id": 838,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Louis (luz)"
+  },
+  {
+   "id": 3455,
+   "kind": "fix",
+   "change": "updated",
+   "monster": "Lucia (fuego)"
+  },
+  {
+   "id": 835,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Luer (agua)"
+  },
+  {
+   "id": 710,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Lushen (viento)"
+  },
+  {
+   "id": 2753,
+   "kind": "fix",
+   "change": "new",
+   "monster": "M. BISON (fuego)"
+  },
+  {
+   "id": 2755,
+   "kind": "fix",
+   "change": "new",
+   "monster": "M. BISON (luz)"
+  },
+  {
+   "id": 3428,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Madeleine Cookie (agua)"
+  },
+  {
+   "id": 3429,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Madeleine Cookie (fuego)"
+  },
+  {
+   "id": 3431,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Madeleine Cookie (luz)"
+  },
+  {
+   "id": 3432,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Madeleine Cookie (oscuridad)"
+  },
+  {
+   "id": 3430,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Madeleine Cookie (viento)"
+  },
+  {
+   "id": 2105,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Magnum (luz)"
+  },
+  {
+   "id": 725,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Malaka (agua)"
+  },
+  {
+   "id": 1222,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Manannan (oscuridad)"
+  },
+  {
+   "id": 3469,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Manon (agua)"
+  },
+  {
+   "id": 609,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Mav (viento)"
+  },
+  {
+   "id": 3798,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Mayasura (agua)"
+  },
+  {
+   "id": 1461,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Mo Long (agua)"
+  },
+  {
+   "id": 2410,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Narsha (luz)"
+  },
+  {
+   "id": 1451,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Oberon (luz)"
+  },
+  {
+   "id": 1218,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Okeanos (fuego)"
+  },
+  {
+   "id": 3154,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Oliver (viento)"
+  },
+  {
+   "id": 888,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Pang (luz)"
+  },
+  {
+   "id": 2010,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Pater (oscuridad)"
+  },
+  {
+   "id": 2020,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Pater (oscuridad)"
+  },
+  {
+   "id": 3496,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Pavé (fuego)"
+  },
+  {
+   "id": 1567,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Pirate Captain (oscuridad)"
+  },
+  {
+   "id": 1221,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Pontos (luz)"
+  },
+  {
+   "id": 1219,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Poseidon (agua)"
+  },
+  {
+   "id": 3497,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Praline (viento)"
+  },
+  {
+   "id": 58,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Priz (luz)"
+  },
+  {
+   "id": 3457,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Pudding Princess (luz)"
+  },
+  {
+   "id": 3388,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Pure Vanilla Cookie (fuego)"
+  },
+  {
+   "id": 3389,
+   "kind": "fix",
    "change": "new",
    "monster": "Pure Vanilla Cookie (viento)"
+  },
+  {
+   "id": 5172,
+   "kind": "fix",
+   "change": "updated",
+   "monster": "Purian (agua)"
+  },
+  {
+   "id": 1139,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Qitian Dasheng (luz)"
+  },
+  {
+   "id": 4528,
+   "kind": "fix",
+   "change": "updated",
+   "monster": "Rick (oscuridad)"
+  },
+  {
+   "id": 4521,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Rick (viento)"
+  },
+  {
+   "id": 4526,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Rick (viento)"
+  },
+  {
+   "id": 1524,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Rina (agua)"
+  },
+  {
+   "id": 208,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Roid (viento)"
+  },
+  {
+   "id": 3485,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Rosemary (agua)"
+  },
+  {
+   "id": 906,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Samurai (agua)"
+  },
+  {
+   "id": 904,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Samurai (fuego)"
+  },
+  {
+   "id": 908,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Samurai (luz)"
+  },
+  {
+   "id": 905,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Samurai (oscuridad)"
+  },
+  {
+   "id": 907,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Samurai (viento)"
+  },
+  {
+   "id": 3020,
+   "kind": "fix",
+   "change": "updated",
+   "monster": "Sath (fuego)"
+  },
+  {
+   "id": 2409,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Savannah (viento)"
+  },
+  {
+   "id": 3078,
+   "kind": "fix",
+   "change": "updated",
+   "monster": "Seimei (luz)"
+  },
+  {
+   "id": 5140,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Shamar (luz, 2.º despertar)"
+  },
+  {
+   "id": 463,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Shren (luz)"
+  },
+  {
+   "id": 5141,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Shumar (oscuridad, 2.º despertar)"
+  },
+  {
+   "id": 132,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Shushu (luz)"
+  },
+  {
+   "id": 711,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Sian (agua)"
+  },
+  {
+   "id": 1539,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Sige (oscuridad)"
+  },
+  {
+   "id": 861,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Sophia (viento)"
+  },
+  {
+   "id": 669,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Surtr (fuego)"
+  },
+  {
+   "id": 3255,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Susan (agua)"
+  },
+  {
+   "id": 252,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Tantra (fuego)"
+  },
+  {
+   "id": 2008,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Taranys (viento)"
+  },
+  {
+   "id": 2018,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Taranys (viento)"
+  },
+  {
+   "id": 5137,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Tarq (agua, 2.º despertar)"
+  },
+  {
+   "id": 162,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Tatu (fuego)"
+  },
+  {
+   "id": 726,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Taurus (viento)"
+  },
+  {
+   "id": 795,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Tetra (agua)"
+  },
+  {
+   "id": 4668,
+   "kind": "fix",
+   "change": "updated",
+   "monster": "Tityus (fuego)"
+  },
+  {
+   "id": 1530,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Tosi (luz)"
+  },
+  {
+   "id": 3194,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Totemist (agua)"
+  },
+  {
+   "id": 1298,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Trevor (fuego)"
+  },
+  {
+   "id": 4138,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Triss (fuego)"
+  },
+  {
+   "id": 4141,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Triss (oscuridad)"
+  },
+  {
+   "id": 1220,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Triton (viento)"
+  },
+  {
+   "id": 3499,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Truffle (oscuridad)"
+  },
+  {
+   "id": 3509,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Truffle (oscuridad)"
+  },
+  {
+   "id": 3799,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Varuna (fuego)"
+  },
+  {
+   "id": 3804,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Varuna (fuego)"
+  },
+  {
+   "id": 368,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Wei Shin (oscuridad)"
+  },
+  {
+   "id": 649,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Woonhak (oscuridad)"
+  },
+  {
+   "id": 4127,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Yennefer (agua)"
+  },
+  {
+   "id": 4129,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Yennefer (viento)"
+  },
+  {
+   "id": 724,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Zibrolta (fuego)"
+  },
+  {
+   "id": 729,
+   "kind": "fix",
+   "change": "new",
+   "monster": "Zibrolta (fuego)"
   }
  ]
 }

@@ -1,7 +1,17 @@
 {
- "dataVersion": 24,
- "dataDate": "2026-11-28",
+ "dataVersion": 25,
+ "dataDate": "2026-12-14",
  "fixes": {
+  "58": {
+   "monster": "Priz (luz)",
+   "print": "e619f648",
+   "_": "Revisión completa de habilidades (2026-12-12): el texto dice 25 %.",
+   "effects": {
+    "Decrease Damage": {
+     "quantity": 25
+    }
+   }
+  },
   "127": {
    "monster": "Lulu (agua)",
    "print": "0dd4f55c",
@@ -17,12 +27,115 @@
     }
    ]
   },
+  "132": {
+   "monster": "Shushu (luz)",
+   "print": "9448adb2",
+   "_": "Revisión completa de habilidades (2026-12-12): la segunda cura es del 20 % (el 50 % es de la versión «and Friends»).",
+   "effects": {
+    "Heal#2": {
+     "quantity": 20
+    }
+   }
+  },
+  "134": {
+   "monster": "Cogma (fuego)",
+   "print": "8a5ed3c5",
+   "_": "Revisión completa de habilidades (2026-12-12): VEL 2 turnos, como en los demás Imp.",
+   "effects": {
+    "Increase ATK SPD": {
+     "quantity": 2
+    }
+   }
+  },
+  "162": {
+   "monster": "Tatu (fuego)",
+   "print": "fdfcb1cb",
+   "_": "Revisión completa de habilidades (2026-12-12): 50 % de base, como en las demás Pixie.",
+   "effects": {
+    "Increase Glancing Hit Chance": {
+     "chance": 50
+    }
+   }
+  },
   "187": {
    "monster": "Lukan (viento)",
    "print": "51d49128",
    "effects": {
     "Continuous DMG": {
      "aoe": false
+    }
+   }
+  },
+  "207": {
+   "monster": "Kai'en (fuego)",
+   "print": "f3b8dc4a",
+   "_": "Revisión completa de habilidades (2026-12-12): el texto dice 50 % por golpe.",
+   "effects": {
+    "Decrease ATK": {
+     "chance": 50
+    }
+   }
+  },
+  "208": {
+   "monster": "Roid (viento)",
+   "print": "f3b8dc4a",
+   "_": "Revisión completa de habilidades (2026-12-12): el texto dice 50 % por golpe.",
+   "effects": {
+    "Decrease ATK": {
+     "chance": 50
+    }
+   }
+  },
+  "209": {
+   "monster": "Darion (luz)",
+   "print": "f3b8dc4a",
+   "_": "Revisión completa de habilidades (2026-12-12): el texto dice 50 % por golpe.",
+   "effects": {
+    "Decrease ATK": {
+     "chance": 50
+    }
+   }
+  },
+  "252": {
+   "monster": "Tantra (fuego)",
+   "print": "6e02d08e",
+   "_": "Respuesta del usuario (2026-12-12): el escudo y la recuperación son propios.",
+   "effects": {
+    "Shield": {
+     "self": true
+    },
+    "Recovery": {
+     "self": true
+    }
+   }
+  },
+  "256": {
+   "monster": "Kunda (agua)",
+   "print": "6e405ca8",
+   "_": "Revisión completa de habilidades (2026-12-12): se limpia a sí mismo.",
+   "effects": {
+    "Cleanse": {
+     "self": true
+    }
+   }
+  },
+  "265": {
+   "monster": "Ceres (fuego)",
+   "print": "a7a8bea2",
+   "_": "Revisión completa de habilidades (2026-12-12): el texto dice 60 % por golpe.",
+   "effects": {
+    "Continuous DMG": {
+     "chance": 60
+    }
+   }
+  },
+  "314": {
+   "monster": "Hanra (oscuridad)",
+   "print": "def4df78",
+   "_": "Revisión completa de habilidades (2026-12-12): no depende del crítico, como en Gangchun y Suri.",
+   "effects": {
+    "Unrecoverable": {
+     "onCrit": false
     }
    }
   },
@@ -58,6 +171,30 @@
     }
    }
   },
+  "368": {
+   "monster": "Wei Shin (oscuridad)",
+   "print": "389e7625",
+   "_": "Revisión completa de habilidades (2026-12-12): 30 %, como en Xiao Chun.",
+   "effects": {
+    "Additional Attack": {
+     "chance": 30,
+     "self": true
+    }
+   }
+  },
+  "382": {
+   "monster": "Chloe (fuego)",
+   "print": "2fcac12d",
+   "_": "Revisión completa de habilidades (2026-12-12): texto actual: 20 % a todos los aliados (los datos eran de la versión antigua).",
+   "effects": {
+    "Heal#1": {
+     "quantity": 20
+    },
+    "Heal#2": {
+     "remove": true
+    }
+   }
+  },
   "389": {
    "monster": "Michelle (viento)",
    "print": "010367f8",
@@ -73,6 +210,30 @@
    "effects": {
     "Decrease ATK SPD": {
      "chance": 50
+    }
+   }
+  },
+  "463": {
+   "monster": "Shren (luz)",
+   "print": "6a4ea824",
+   "_": "Revisión completa de habilidades (2026-12-12): iguala la vida de ella y del aliado elegido y cura a los dos el 25 % (los datos lo traían como propio y sin cantidad).",
+   "effects": {
+    "Redistribute HP": {
+     "self": false
+    },
+    "Heal": {
+     "self": false,
+     "quantity": 25
+    }
+   }
+  },
+  "484": {
+   "monster": "Anduril (viento)",
+   "print": "d3ea2461",
+   "_": "Revisión completa de habilidades (2026-12-12): la barra es la suya, como en los demás Inferno.",
+   "effects": {
+    "Increase ATB": {
+     "self": true
     }
    }
   },
@@ -96,6 +257,32 @@
     }
    }
   },
+  "560": {
+   "monster": "Fami (luz)",
+   "print": "e93fe7e7",
+   "_": "Revisión completa de habilidades (2026-12-12): el texto sube su Prob. CRI un 50 % en esta habilidad.",
+   "effects": {},
+   "added": [
+    {
+     "name": "Increase Attack Critical Chance",
+     "type": "Neutral",
+     "self": true,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 50
+    }
+   ]
+  },
+  "609": {
+   "monster": "Mav (viento)",
+   "print": "2e7a5993",
+   "_": "Revisión completa de habilidades (2026-12-12): el texto dice 25 %, como en Kuna.",
+   "effects": {
+    "Self-Heal": {
+     "quantity": 25
+    }
+   }
+  },
   "635": {
    "monster": "Gunpyeong (fuego)",
    "print": "202c8d2a",
@@ -107,6 +294,22 @@
      "onCrit": true
     }
    }
+  },
+  "649": {
+   "monster": "Woonhak (oscuridad)",
+   "print": "2e9d8090",
+   "_": "Revisión completa de habilidades (2026-12-12): el texto sube su VEL 2 turnos.",
+   "effects": {},
+   "added": [
+    {
+     "name": "Increase ATK SPD",
+     "type": "Buff",
+     "self": true,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 2
+    }
+   ]
   },
   "662": {
    "monster": "Eshir (luz)",
@@ -123,6 +326,16 @@
     }
    ]
   },
+  "669": {
+   "monster": "Surtr (fuego)",
+   "print": "2504dc47",
+   "_": "Revisión completa de habilidades (2026-12-12): 80 %, como en Hrungnir.",
+   "effects": {
+    "Unrecoverable": {
+     "chance": 80
+    }
+   }
+  },
   "670": {
    "monster": "Hrungnir (oscuridad)",
    "print": "2504dc47",
@@ -132,6 +345,18 @@
     },
     "Unrecoverable": {
      "chance": 80
+    }
+   }
+  },
+  "694": {
+   "monster": "Arnold (fuego)",
+   "print": "73b87a5f",
+   "_": "Revisión completa de habilidades (2026-12-12): bloquea la curación 2 turnos con el 50 %, como en los demás Death Knight.",
+   "effects": {
+    "Elemental Advantage": {
+     "name": "Unrecoverable",
+     "chance": 50,
+     "quantity": 2
     }
    }
   },
@@ -168,9 +393,61 @@
   "704": {
    "monster": "Arnold (fuego)",
    "print": "e4297fad",
+   "_": "Revisión completa de habilidades (2026-12-12): destruye el 50 % del daño.",
    "effects": {
     "Destroy HP": {
-     "self": false
+     "self": false,
+     "quantity": 50
+    }
+   }
+  },
+  "707": {
+   "monster": "Conrad (luz)",
+   "print": "a799958a",
+   "_": "Revisión completa de habilidades (2026-12-12): la barra es de todos los aliados.",
+   "effects": {
+    "Increase ATB": {
+     "aoe": true
+    }
+   }
+  },
+  "709": {
+   "monster": "Jojo (fuego)",
+   "print": "5b5c166d",
+   "_": "Revisión completa de habilidades (2026-12-12): el texto dice 70 %, como en Liebli.",
+   "effects": {
+    "Unrecoverable": {
+     "chance": 70
+    }
+   }
+  },
+  "710": {
+   "monster": "Lushen (viento)",
+   "print": "5b5c166d",
+   "_": "Revisión completa de habilidades (2026-12-12): el texto dice 70 %, como en Liebli.",
+   "effects": {
+    "Unrecoverable": {
+     "chance": 70
+    }
+   }
+  },
+  "711": {
+   "monster": "Sian (agua)",
+   "print": "5b5c166d",
+   "_": "Revisión completa de habilidades (2026-12-12): el texto dice 70 %, como en Liebli.",
+   "effects": {
+    "Unrecoverable": {
+     "chance": 70
+    }
+   }
+  },
+  "712": {
+   "monster": "Figaro (luz)",
+   "print": "5b5c166d",
+   "_": "Revisión completa de habilidades (2026-12-12): el texto dice 70 %, como en Liebli.",
+   "effects": {
+    "Unrecoverable": {
+     "chance": 70
     }
    }
   },
@@ -208,6 +485,66 @@
     }
    }
   },
+  "724": {
+   "monster": "Zibrolta (fuego)",
+   "print": "a7554dd1",
+   "_": "Revisión completa de habilidades (2026-12-12): la bomba explota a los 2 turnos.",
+   "effects": {
+    "Bomb": {
+     "quantity": 2
+    }
+   }
+  },
+  "725": {
+   "monster": "Malaka (agua)",
+   "print": "a7554dd1",
+   "_": "Revisión completa de habilidades (2026-12-12): la bomba explota a los 2 turnos.",
+   "effects": {
+    "Bomb": {
+     "quantity": 2
+    }
+   }
+  },
+  "726": {
+   "monster": "Taurus (viento)",
+   "print": "a7554dd1",
+   "_": "Revisión completa de habilidades (2026-12-12): la bomba explota a los 2 turnos.",
+   "effects": {
+    "Bomb": {
+     "quantity": 2
+    }
+   }
+  },
+  "727": {
+   "monster": "Dover (luz)",
+   "print": "a7554dd1",
+   "_": "Revisión completa de habilidades (2026-12-12): la bomba explota a los 2 turnos.",
+   "effects": {
+    "Bomb": {
+     "quantity": 2
+    }
+   }
+  },
+  "728": {
+   "monster": "Bering (oscuridad)",
+   "print": "a7554dd1",
+   "_": "Revisión completa de habilidades (2026-12-12): la bomba explota a los 2 turnos.",
+   "effects": {
+    "Bomb": {
+     "quantity": 2
+    }
+   }
+  },
+  "729": {
+   "monster": "Zibrolta (fuego)",
+   "print": "91672dda",
+   "_": "Revisión completa de habilidades (2026-12-12): a todos los enemigos, como en Bering.",
+   "effects": {
+    "Continuous DMG": {
+     "aoe": true
+    }
+   }
+  },
   "751": {
    "monster": "Ling Ling (viento)",
    "print": "19da8e30",
@@ -239,20 +576,24 @@
   "759": {
    "monster": "Lich / Antares (fuego)",
    "print": "b49461e7",
+   "_": "Revisión completa de habilidades (2026-12-12): absorbe la barra de los enemigos (no es un efecto propio).",
    "effects": {
     "Absorb ATB": {
      "chance": 35,
-     "quantity": 25
+     "quantity": 25,
+     "self": false
     }
    }
   },
   "760": {
    "monster": "Lich / Halphas (luz)",
    "print": "b49461e7",
+   "_": "Revisión completa de habilidades (2026-12-12): absorbe la barra de los enemigos (no es un efecto propio).",
    "effects": {
     "Absorb ATB": {
      "chance": 35,
-     "quantity": 25
+     "quantity": 25,
+     "self": false
     }
    }
   },
@@ -322,12 +663,32 @@
     }
    }
   },
+  "795": {
+   "monster": "Tetra (agua)",
+   "print": "1aab2799",
+   "_": "Revisión completa de habilidades (2026-12-12): el texto dice 15 %.",
+   "effects": {
+    "Heal": {
+     "quantity": 15
+    }
+   }
+  },
   "796": {
    "monster": "Cichlid (viento)",
    "print": "848a8eb3",
    "effects": {
     "Increase Cooltime": {
      "quantity": 2
+    }
+   }
+  },
+  "804": {
+   "monster": "Kamiya (oscuridad)",
+   "print": "5f74723b",
+   "_": "Revisión completa de habilidades (2026-12-12): se cura un % del daño hecho (robar vida, como la S1 de Sieq), no del HP máximo.",
+   "effects": {
+    "Heal": {
+     "name": "Self-Heal"
     }
    }
   },
@@ -376,6 +737,118 @@
     }
    }
   },
+  "834": {
+   "monster": "Jean (fuego)",
+   "print": "b37561fe",
+   "_": "Revisión completa de habilidades (2026-12-12): el texto da un 30 % de Prob. CRI de más, como su S2.",
+   "effects": {},
+   "added": [
+    {
+     "name": "Increase Attack Critical Chance",
+     "type": "Neutral",
+     "self": true,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 30
+    }
+   ]
+  },
+  "835": {
+   "monster": "Luer (agua)",
+   "print": "b37561fe",
+   "_": "Revisión completa de habilidades (2026-12-12): el texto da un 30 % de Prob. CRI de más, como su S2.",
+   "effects": {},
+   "added": [
+    {
+     "name": "Increase Attack Critical Chance",
+     "type": "Neutral",
+     "self": true,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 30
+    }
+   ]
+  },
+  "836": {
+   "monster": "Julien (viento)",
+   "print": "b37561fe",
+   "_": "Revisión completa de habilidades (2026-12-12): el texto da un 30 % de Prob. CRI de más, como su S2.",
+   "effects": {},
+   "added": [
+    {
+     "name": "Increase Attack Critical Chance",
+     "type": "Neutral",
+     "self": true,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 30
+    }
+   ]
+  },
+  "837": {
+   "monster": "Guillaume (oscuridad)",
+   "print": "b37561fe",
+   "_": "Revisión completa de habilidades (2026-12-12): el texto da un 30 % de Prob. CRI de más, como su S2.",
+   "effects": {},
+   "added": [
+    {
+     "name": "Increase Attack Critical Chance",
+     "type": "Neutral",
+     "self": true,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 30
+    }
+   ]
+  },
+  "838": {
+   "monster": "Louis (luz)",
+   "print": "b37561fe",
+   "_": "Revisión completa de habilidades (2026-12-12): el texto da un 30 % de Prob. CRI de más, como su S2.",
+   "effects": {},
+   "added": [
+    {
+     "name": "Increase Attack Critical Chance",
+     "type": "Neutral",
+     "self": true,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 30
+    }
+   ]
+  },
+  "840": {
+   "monster": "Guillaume (oscuridad)",
+   "print": "52ea8125",
+   "_": "Revisión completa de habilidades (2026-12-12): ignora la reducción de daño, como Jean.",
+   "effects": {},
+   "added": [
+    {
+     "name": "Ignore Damage Reduction",
+     "type": "Neutral",
+     "self": false,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 0
+    }
+   ]
+  },
+  "841": {
+   "monster": "Julien (viento)",
+   "print": "52ea8125",
+   "_": "Revisión completa de habilidades (2026-12-12): ignora la reducción de daño, como Jean.",
+   "effects": {},
+   "added": [
+    {
+     "name": "Ignore Damage Reduction",
+     "type": "Neutral",
+     "self": false,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 0
+    }
+   ]
+  },
   "846": {
    "monster": "Louis (luz)",
    "print": "e66c6bf2",
@@ -390,12 +863,42 @@
     }
    }
   },
+  "857": {
+   "monster": "Eva (luz)",
+   "print": "9f86aec9",
+   "_": "Revisión completa de habilidades (2026-12-12): barra +100 %, como Sophia.",
+   "effects": {
+    "Increase ATB": {
+     "quantity": 100
+    }
+   }
+  },
   "859": {
    "monster": "Pierrette / Clara (fuego)",
    "print": "8a8d1104",
    "effects": {},
    "hits": 4,
    "formula": "1.05*{ATK}"
+  },
+  "861": {
+   "monster": "Sophia (viento)",
+   "print": "8ed6293f",
+   "_": "Revisión completa de habilidades (2026-12-12): con la vida llena absorbe toda la barra (los datos no traían la cantidad).",
+   "effects": {
+    "Absorb ATB": {
+     "quantity": 100
+    }
+   }
+  },
+  "865": {
+   "monster": "Galleon (agua)",
+   "print": "e9e07fac",
+   "_": "Revisión completa de habilidades (2026-12-12): 75 % de base, como los demás Pirate Captain.",
+   "effects": {
+    "Decrease DEF": {
+     "chance": 75
+    }
+   }
   },
   "876": {
    "monster": "Barque",
@@ -405,6 +908,38 @@
      "chance": 100
     }
    }
+  },
+  "887": {
+   "monster": "Hwa (fuego)",
+   "print": "02c410e3",
+   "_": "Revisión completa de habilidades (2026-12-12): +15 % de daño por debuff del enemigo.",
+   "effects": {},
+   "added": [
+    {
+     "name": "Debuff Bonus Damage",
+     "type": "Neutral",
+     "self": true,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 15
+    }
+   ]
+  },
+  "888": {
+   "monster": "Pang (luz)",
+   "print": "02c410e3",
+   "_": "Revisión completa de habilidades (2026-12-12): +15 % de daño por debuff del enemigo.",
+   "effects": {},
+   "added": [
+    {
+     "name": "Debuff Bonus Damage",
+     "type": "Neutral",
+     "self": true,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 15
+    }
+   ]
   },
   "890": {
    "monster": "Su (agua)",
@@ -418,6 +953,56 @@
     },
     "Increase ATB": {
      "self": true
+    }
+   }
+  },
+  "904": {
+   "monster": "Samurai (fuego)",
+   "print": "5b546ab3",
+   "_": "Revisión completa de habilidades (2026-12-12): el daño continuo no depende del crítico.",
+   "effects": {
+    "Continuous DMG": {
+     "onCrit": false
+    }
+   }
+  },
+  "905": {
+   "monster": "Samurai (oscuridad)",
+   "print": "5b546ab3",
+   "_": "Revisión completa de habilidades (2026-12-12): el daño continuo no depende del crítico.",
+   "effects": {
+    "Continuous DMG": {
+     "onCrit": false
+    }
+   }
+  },
+  "906": {
+   "monster": "Samurai (agua)",
+   "print": "7e34c133",
+   "_": "Revisión completa de habilidades (2026-12-12): la VEL no depende del crítico.",
+   "effects": {
+    "Increase ATK SPD": {
+     "onCrit": false
+    }
+   }
+  },
+  "907": {
+   "monster": "Samurai (viento)",
+   "print": "7e34c133",
+   "_": "Revisión completa de habilidades (2026-12-12): la VEL no depende del crítico.",
+   "effects": {
+    "Increase ATK SPD": {
+     "onCrit": false
+    }
+   }
+  },
+  "908": {
+   "monster": "Samurai (luz)",
+   "print": "7e34c133",
+   "_": "Revisión completa de habilidades (2026-12-12): la VEL no depende del crítico.",
+   "effects": {
+    "Increase ATK SPD": {
+     "onCrit": false
     }
    }
   },
@@ -462,12 +1047,35 @@
     }
    }
   },
+  "938": {
+   "monster": "Izaria (agua)",
+   "print": "0946dd3f",
+   "_": "Revisión completa de habilidades (2026-12-12): el Sleep venía dos veces.",
+   "effects": {
+    "Sleep#2": {
+     "remove": true
+    }
+   }
+  },
   "941": {
    "monster": "Akia (fuego)",
    "print": "fe288aa7",
    "effects": {
     "Sleep": {
      "aoe": true
+    }
+   }
+  },
+  "942": {
+   "monster": "Izaria (agua)",
+   "print": "36bdb421",
+   "_": "Revisión completa de habilidades (2026-12-12): se cura el 50 % del daño hecho y absorbe la barra del enemigo.",
+   "effects": {
+    "Heal": {
+     "name": "Self-Heal"
+    },
+    "Absorb ATB": {
+     "self": false
     }
    }
   },
@@ -516,6 +1124,16 @@
      "quantity": 0
     }
    ]
+  },
+  "983": {
+   "monster": "Icares (oscuridad)",
+   "print": "cb772e46",
+   "_": "Respuesta del usuario (2026-12-12): se cura lo que quita, el 50 % de su HP máximo.",
+   "effects": {
+    "Heal": {
+     "quantity": 50
+    }
+   }
   },
   "986": {
    "monster": "Tilasha (oscuridad)",
@@ -608,6 +1226,26 @@
     }
    }
   },
+  "1028": {
+   "monster": "Ariel (agua)",
+   "print": "74093368",
+   "_": "Revisión completa de habilidades (2026-12-12): el texto dice 50 %.",
+   "effects": {
+    "Heal": {
+     "quantity": 50
+    }
+   }
+  },
+  "1038": {
+   "monster": "Kumar (fuego)",
+   "print": "0933c613",
+   "_": "Revisión completa de habilidades (2026-12-12): quita 1 buff.",
+   "effects": {
+    "Remove Buff": {
+     "quantity": 1
+    }
+   }
+  },
   "1042": {
    "monster": "Rahul (oscuridad)",
    "print": "c568c16f",
@@ -645,6 +1283,54 @@
     }
    }
   },
+  "1109": {
+   "monster": "Beth (agua)",
+   "print": "1d5e21f0",
+   "_": "Revisión completa de habilidades (2026-12-12): la barra de cada enemigo baja un 30 % por cada debuff que tiene ESE enemigo.",
+   "effects": {
+    "Decrease ATB": {
+     "remove": true
+    }
+   },
+   "added": [
+    {
+     "name": "Decrease ATB",
+     "type": "Neutral",
+     "self": false,
+     "aoe": true,
+     "chance": 100,
+     "quantity": 30,
+     "note": "for each harmful effect granted on the target"
+    }
+   ]
+  },
+  "1112": {
+   "monster": "Asima (luz)",
+   "print": "bcfd5859",
+   "_": "Respuesta del usuario (2026-12-12): bajar la DEF y el daño continuo entran al 100 % (el texto no da probabilidad). Revisión completa: la barra, +10 % por cada daño continuo de los enemigos tras el ataque.",
+   "effects": {
+    "Decrease DEF": {
+     "chance": 100
+    },
+    "Continuous DMG": {
+     "chance": 100
+    },
+    "Increase ATB": {
+     "remove": true
+    }
+   },
+   "added": [
+    {
+     "name": "Increase ATB",
+     "type": "Neutral",
+     "self": true,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 10,
+     "note": "per continuous damage granted on the enemies after the attack"
+    }
+   ]
+  },
   "1113": {
    "monster": "Craka / Hell Lady (oscuridad)",
    "print": "c7e91e4c",
@@ -666,6 +1352,37 @@
     },
     "Stun": {
      "onCrit": false
+    }
+   }
+  },
+  "1139": {
+   "monster": "Qitian Dasheng (luz)",
+   "print": "7a286f6c",
+   "_": "Revisión completa de habilidades (2026-12-12): la barra de cada enemigo baja un 30 % por cada debuff que tiene ESE enemigo.",
+   "effects": {
+    "Decrease ATB": {
+     "remove": true
+    }
+   },
+   "added": [
+    {
+     "name": "Decrease ATB",
+     "type": "Neutral",
+     "self": false,
+     "aoe": true,
+     "chance": 0,
+     "quantity": 30,
+     "note": "for each harmful effect granted on the target"
+    }
+   ]
+  },
+  "1169": {
+   "monster": "Laima (luz)",
+   "print": "4cf6493e",
+   "_": "Revisión completa de habilidades (2026-12-12): Recuperación 3 turnos.",
+   "effects": {
+    "Recovery": {
+     "quantity": 3
     }
    }
   },
@@ -715,6 +1432,110 @@
     }
    }
   },
+  "1210": {
+   "monster": "Brandia (fuego)",
+   "print": "ab96da55",
+   "_": "Revisión completa de habilidades (2026-12-12): la barra es la suya, como en Elenoa.",
+   "effects": {
+    "Increase ATB": {
+     "self": true
+    }
+   }
+  },
+  "1218": {
+   "monster": "Okeanos (fuego)",
+   "print": "7c81c252",
+   "_": "Revisión completa de habilidades (2026-12-12): pasa 2 debuffs y +15 % de daño si no hay ninguno, como Triton.",
+   "effects": {
+    "Transfer Debuff": {
+     "quantity": 2
+    }
+   },
+   "added": [
+    {
+     "name": "Increase Damage",
+     "type": "Neutral",
+     "self": true,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 15,
+     "note": "If there are no harmful effects to transfer"
+    }
+   ]
+  },
+  "1219": {
+   "monster": "Poseidon (agua)",
+   "print": "7c81c252",
+   "_": "Revisión completa de habilidades (2026-12-12): pasa 2 debuffs y +15 % de daño si no hay ninguno, como Triton.",
+   "effects": {
+    "Transfer Debuff": {
+     "quantity": 2
+    }
+   },
+   "added": [
+    {
+     "name": "Increase Damage",
+     "type": "Neutral",
+     "self": true,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 15,
+     "note": "If there are no harmful effects to transfer"
+    }
+   ]
+  },
+  "1220": {
+   "monster": "Triton (viento)",
+   "print": "02870a13",
+   "_": "Revisión completa de habilidades (2026-12-12): pasa 2 debuffs.",
+   "effects": {
+    "Transfer Debuff": {
+     "quantity": 2
+    }
+   }
+  },
+  "1221": {
+   "monster": "Pontos (luz)",
+   "print": "7c81c252",
+   "_": "Revisión completa de habilidades (2026-12-12): pasa 2 debuffs y +15 % de daño si no hay ninguno, como Triton.",
+   "effects": {
+    "Transfer Debuff": {
+     "quantity": 2
+    }
+   },
+   "added": [
+    {
+     "name": "Increase Damage",
+     "type": "Neutral",
+     "self": true,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 15,
+     "note": "If there are no harmful effects to transfer"
+    }
+   ]
+  },
+  "1222": {
+   "monster": "Manannan (oscuridad)",
+   "print": "7c81c252",
+   "_": "Revisión completa de habilidades (2026-12-12): pasa 2 debuffs y +15 % de daño si no hay ninguno, como Triton.",
+   "effects": {
+    "Transfer Debuff": {
+     "quantity": 2
+    }
+   },
+   "added": [
+    {
+     "name": "Increase Damage",
+     "type": "Neutral",
+     "self": true,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 15,
+     "note": "If there are no harmful effects to transfer"
+    }
+   ]
+  },
   "1243": {
    "monster": "Valkyrja (fuego) / Vanessa",
    "print": "52419eec",
@@ -739,6 +1560,26 @@
    "effects": {
     "Immunity": {
      "aoe": true
+    }
+   }
+  },
+  "1298": {
+   "monster": "Trevor (fuego)",
+   "print": "ce95eaf5",
+   "_": "Revisión completa de habilidades (2026-12-12): se cura un % del daño hecho (robar vida, como la S1 de Sieq), no del HP máximo.",
+   "effects": {
+    "Heal": {
+     "name": "Self-Heal"
+    }
+   }
+  },
+  "1299": {
+   "monster": "Karl (oscuridad)",
+   "print": "ce95eaf5",
+   "_": "Revisión completa de habilidades (2026-12-12): se cura un % del daño hecho (robar vida, como la S1 de Sieq), no del HP máximo.",
+   "effects": {
+    "Heal": {
+     "name": "Self-Heal"
     }
    }
   },
@@ -779,6 +1620,16 @@
     }
    }
   },
+  "1409": {
+   "monster": "Adrian (fuego)",
+   "print": "ca9db74c",
+   "_": "Revisión completa de habilidades (2026-12-12): 1 turno.",
+   "effects": {
+    "Unrecoverable": {
+     "quantity": 1
+    }
+   }
+  },
   "1437": {
    "monster": "Kroa (oscuridad)",
    "print": "eef09e61",
@@ -798,6 +1649,59 @@
     }
    }
   },
+  "1451": {
+   "monster": "Oberon (luz)",
+   "print": "e9406da2",
+   "_": "Revisión completa de habilidades (2026-12-12): el Invencible propio es siempre tras atacar, no solo al matar.",
+   "effects": {
+    "Invincible": {
+     "remove": true
+    }
+   },
+   "added": [
+    {
+     "name": "Invincible",
+     "type": "Buff",
+     "self": true,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 1
+    }
+   ]
+  },
+  "1461": {
+   "monster": "Mo Long (agua)",
+   "print": "ee642314",
+   "_": "Revisión completa de habilidades (2026-12-12): quitar un buff y aturdir son solo del tercer golpe.",
+   "effects": {
+    "Remove Buff": {
+     "remove": true
+    },
+    "Stun": {
+     "remove": true
+    }
+   },
+   "added": [
+    {
+     "name": "Remove Buff",
+     "type": "Neutral",
+     "self": false,
+     "aoe": true,
+     "chance": 25,
+     "quantity": 1,
+     "note": "3rd hit"
+    },
+    {
+     "name": "Stun",
+     "type": "Debuff",
+     "self": false,
+     "aoe": true,
+     "chance": 25,
+     "quantity": 1,
+     "note": "3rd hit"
+    }
+   ]
+  },
   "1463": {
    "monster": "Panda Warrior / Xiong Fei (fuego)",
    "print": "b09e087f",
@@ -811,6 +1715,35 @@
     },
     "Decrease ATK SPD": {
      "quantity": 2
+    }
+   }
+  },
+  "1471": {
+   "monster": "Julianne (luz)",
+   "print": "d5ac44d7",
+   "_": "Revisión completa de habilidades (2026-12-12): el texto da un 30 % de Prob. CRI de más.",
+   "effects": {},
+   "added": [
+    {
+     "name": "Increase Attack Critical Chance",
+     "type": "Neutral",
+     "self": true,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 30
+    }
+   ]
+  },
+  "1485": {
+   "monster": "Iona (luz)",
+   "print": "2fcac12d",
+   "_": "Revisión completa de habilidades (2026-12-12): texto actual: 20 % a todos los aliados (los datos eran de la versión antigua).",
+   "effects": {
+    "Heal#1": {
+     "quantity": 20
+    },
+    "Heal#2": {
+     "remove": true
     }
    }
   },
@@ -844,12 +1777,75 @@
     }
    ]
   },
+  "1524": {
+   "monster": "Rina (agua)",
+   "print": "dde1a5e1",
+   "_": "Revisión completa de habilidades (2026-12-12): texto actual: 20 % a todos los aliados (los datos eran de la versión antigua).",
+   "effects": {
+    "Heal#2": {
+     "quantity": 20
+    },
+    "Heal#1": {
+     "remove": true
+    }
+   }
+  },
+  "1530": {
+   "monster": "Tosi (luz)",
+   "print": "7e34c133",
+   "_": "Revisión completa de habilidades (2026-12-12): la VEL no depende del crítico.",
+   "effects": {
+    "Increase ATK SPD": {
+     "onCrit": false
+    }
+   }
+  },
+  "1531": {
+   "monster": "Kaito (viento)",
+   "print": "7e34c133",
+   "_": "Revisión completa de habilidades (2026-12-12): la VEL no depende del crítico.",
+   "effects": {
+    "Increase ATK SPD": {
+     "onCrit": false
+    }
+   }
+  },
+  "1532": {
+   "monster": "Kaz (agua)",
+   "print": "7e34c133",
+   "_": "Revisión completa de habilidades (2026-12-12): la VEL no depende del crítico.",
+   "effects": {
+    "Increase ATK SPD": {
+     "onCrit": false
+    }
+   }
+  },
   "1533": {
    "monster": "Kaz (agua)",
    "print": "7fae25a1",
    "effects": {
     "Decrease ATB": {
      "chance": 100
+    }
+   }
+  },
+  "1539": {
+   "monster": "Sige (oscuridad)",
+   "print": "5b546ab3",
+   "_": "Revisión completa de habilidades (2026-12-12): el daño continuo no depende del crítico.",
+   "effects": {
+    "Continuous DMG": {
+     "onCrit": false
+    }
+   }
+  },
+  "1540": {
+   "monster": "Jun (fuego)",
+   "print": "5b546ab3",
+   "_": "Revisión completa de habilidades (2026-12-12): el daño continuo no depende del crítico.",
+   "effects": {
+    "Continuous DMG": {
+     "onCrit": false
     }
    }
   },
@@ -877,6 +1873,16 @@
    "effects": {
     "Continuous DMG": {
      "chance": 75
+    }
+   }
+  },
+  "1567": {
+   "monster": "Pirate Captain (oscuridad)",
+   "print": "a3c918a9",
+   "_": "Revisión completa de habilidades (2026-12-12): baja la DEF del enemigo.",
+   "effects": {
+    "Increase DEF": {
+     "name": "Decrease DEF"
     }
    }
   },
@@ -1185,6 +2191,79 @@
     }
    }
   },
+  "1989": {
+   "monster": "Felleria (luz)",
+   "print": "96fba8e3",
+   "_": "Revisión completa de habilidades (2026-12-12): cura 20 % y escudo 15 % (venían cruzados).",
+   "effects": {
+    "Heal": {
+     "quantity": 20
+    },
+    "Shield": {
+     "quantity": 15
+    }
+   }
+  },
+  "1996": {
+   "monster": "Druid (agua)",
+   "print": "cedca50b",
+   "_": "Revisión completa de habilidades (2026-12-12): se cura un % del daño hecho (robar vida, como la S1 de Sieq), no del HP máximo.",
+   "effects": {
+    "Heal": {
+     "name": "Self-Heal"
+    }
+   }
+  },
+  "1998": {
+   "monster": "Druid (viento)",
+   "print": "cedca50b",
+   "_": "Revisión completa de habilidades (2026-12-12): se cura un % del daño hecho (robar vida, como la S1 de Sieq), no del HP máximo.",
+   "effects": {
+    "Heal": {
+     "name": "Self-Heal"
+    }
+   }
+  },
+  "2000": {
+   "monster": "Druid (oscuridad)",
+   "print": "23b28183",
+   "_": "Revisión completa de habilidades (2026-12-12): se cura un % del daño hecho (robar vida, como la S1 de Sieq), no del HP máximo.",
+   "effects": {
+    "Heal": {
+     "name": "Self-Heal"
+    }
+   }
+  },
+  "2006": {
+   "monster": "Abellio (agua)",
+   "print": "8168a73f",
+   "_": "Revisión completa de habilidades (2026-12-12): se cura un % del daño hecho (robar vida, como la S1 de Sieq), no del HP máximo.",
+   "effects": {
+    "Heal": {
+     "name": "Self-Heal"
+    }
+   }
+  },
+  "2008": {
+   "monster": "Taranys (viento)",
+   "print": "8168a73f",
+   "_": "Revisión completa de habilidades (2026-12-12): se cura un % del daño hecho (robar vida, como la S1 de Sieq), no del HP máximo.",
+   "effects": {
+    "Heal": {
+     "name": "Self-Heal"
+    }
+   }
+  },
+  "2010": {
+   "monster": "Pater (oscuridad)",
+   "print": "653786b7",
+   "_": "Revisión completa de habilidades (2026-12-12): se cura un % del daño hecho (robar vida, como la S1 de Sieq), no del HP máximo.",
+   "effects": {
+    "Heal": {
+     "name": "Self-Heal"
+    }
+   }
+  },
   "2012": {
    "monster": "Bellenus (fuego)",
    "print": "76cd53fc",
@@ -1245,6 +2324,52 @@
     }
    ]
   },
+  "2016": {
+   "monster": "Abellio (agua)",
+   "print": "c39f4790",
+   "_": "Revisión completa de habilidades (2026-12-12): se cura un % del daño hecho (robar vida, como la S1 de Sieq), no del HP máximo.",
+   "effects": {
+    "Heal": {
+     "name": "Self-Heal"
+    }
+   }
+  },
+  "2018": {
+   "monster": "Taranys (viento)",
+   "print": "8168a73f",
+   "_": "Revisión completa de habilidades (2026-12-12): se cura un % del daño hecho (robar vida, como la S1 de Sieq), no del HP máximo.",
+   "effects": {
+    "Heal": {
+     "name": "Self-Heal"
+    }
+   }
+  },
+  "2020": {
+   "monster": "Pater (oscuridad)",
+   "print": "653786b7",
+   "_": "Revisión completa de habilidades (2026-12-12): se cura un % del daño hecho (robar vida, como la S1 de Sieq), no del HP máximo.",
+   "effects": {
+    "Heal": {
+     "name": "Self-Heal"
+    }
+   }
+  },
+  "2105": {
+   "monster": "Magnum (luz)",
+   "print": "a9324c12",
+   "_": "Revisión completa de habilidades (2026-12-12): más daño por buff quitado, como Covenant.",
+   "effects": {},
+   "added": [
+    {
+     "name": "Buff Bonus Damage",
+     "type": "Neutral",
+     "self": false,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 0
+    }
+   ]
+  },
   "2120": {
    "monster": "Abigail (agua)",
    "print": "eca08cd4",
@@ -1253,6 +2378,55 @@
      "quantity": 2
     }
    }
+  },
+  "2122": {
+   "monster": "Christina (viento)",
+   "print": "c707dcd7",
+   "_": "Revisión completa de habilidades (2026-12-12): ataque a un solo enemigo.",
+   "effects": {
+    "Continuous DMG": {
+     "aoe": false
+    },
+    "Remove Buff": {
+     "aoe": false
+    }
+   }
+  },
+  "2124": {
+   "monster": "Bella (oscuridad)",
+   "print": "c707dcd7",
+   "_": "Revisión completa de habilidades (2026-12-12): ataque a un solo enemigo.",
+   "effects": {
+    "Continuous DMG": {
+     "aoe": false
+    },
+    "Remove Buff": {
+     "aoe": false
+    }
+   }
+  },
+  "2125": {
+   "monster": "Abigail (agua)",
+   "print": "20fb79cc",
+   "_": "Revisión completa de habilidades (2026-12-12): quita todos los buffs solo al objetivo; a los demás solo les baja la barra.",
+   "effects": {
+    "Remove Buff#1": {
+     "remove": true
+    },
+    "Remove Buff#2": {
+     "remove": true
+    }
+   },
+   "added": [
+    {
+     "name": "Remove Buff",
+     "type": "Neutral",
+     "self": false,
+     "aoe": false,
+     "chance": 100,
+     "quantity": 0
+    }
+   ]
   },
   "2126": {
    "monster": "Scarlett (fuego)",
@@ -1266,11 +2440,25 @@
   "2128": {
    "monster": "Emily (luz)",
    "print": "11905dd5",
+   "_": "Revisión completa de habilidades (2026-12-12): absorbe toda la barra solo al objetivo; a los demás, el golpe y el aturdir.",
    "effects": {
     "Stun": {
      "chance": 50
+    },
+    "Absorb ATB": {
+     "remove": true
     }
-   }
+   },
+   "added": [
+    {
+     "name": "Absorb ATB",
+     "type": "Neutral",
+     "self": false,
+     "aoe": false,
+     "chance": 100,
+     "quantity": 100
+    }
+   ]
   },
   "2134": {
    "monster": "Tian Lang (luz)",
@@ -1281,6 +2469,19 @@
     },
     "Decrease ATB": {
      "chance": 100
+    }
+   }
+  },
+  "2138": {
+   "monster": "Eirgar (oscuridad)",
+   "print": "e8e1895d",
+   "_": "Revisión completa de habilidades (2026-12-12): los tres efectos son al 75 %.",
+   "effects": {
+    "Decrease ATK": {
+     "chance": 75
+    },
+    "Decrease ATK SPD": {
+     "chance": 75
     }
    }
   },
@@ -1308,6 +2509,16 @@
    "effects": {
     "Increase ATB": {
      "self": true
+    }
+   }
+  },
+  "2221": {
+   "monster": "Belladeon (luz, 2.º despertar)",
+   "print": "083fb6d9",
+   "_": "Revisión completa de habilidades (2026-12-12): el texto dice 30 %.",
+   "effects": {
+    "Increase ATB": {
+     "quantity": 30
     }
    }
   },
@@ -1370,6 +2581,216 @@
     }
    }
   },
+  "2409": {
+   "monster": "Savannah (viento)",
+   "print": "b59d1583",
+   "_": "Revisión completa de habilidades (2026-12-12): cambia todos los buffs.",
+   "effects": {
+    "Remove Buff": {
+     "quantity": 0
+    }
+   }
+  },
+  "2410": {
+   "monster": "Narsha (luz)",
+   "print": "b59d1583",
+   "_": "Revisión completa de habilidades (2026-12-12): cambia todos los buffs.",
+   "effects": {
+    "Remove Buff": {
+     "quantity": 0
+    }
+   }
+  },
+  "2422": {
+   "monster": "Beast Rider (agua)",
+   "print": "6ccfbaa3",
+   "_": "Revisión completa de habilidades (2026-12-12): forma sin la bestia: baja la VEL 2 turnos con el 30 % (los datos no traían ningún efecto).",
+   "effects": {},
+   "added": [
+    {
+     "name": "Decrease ATK SPD",
+     "type": "Debuff",
+     "self": false,
+     "aoe": false,
+     "chance": 30,
+     "quantity": 2
+    }
+   ]
+  },
+  "2423": {
+   "monster": "Beast Rider (fuego)",
+   "print": "6ccfbaa3",
+   "_": "Revisión completa de habilidades (2026-12-12): forma sin la bestia: baja la VEL 2 turnos con el 30 % (los datos no traían ningún efecto).",
+   "effects": {},
+   "added": [
+    {
+     "name": "Decrease ATK SPD",
+     "type": "Debuff",
+     "self": false,
+     "aoe": false,
+     "chance": 30,
+     "quantity": 2
+    }
+   ]
+  },
+  "2424": {
+   "monster": "Beast Rider (viento)",
+   "print": "6ccfbaa3",
+   "_": "Revisión completa de habilidades (2026-12-12): forma sin la bestia: baja la VEL 2 turnos con el 30 % (los datos no traían ningún efecto).",
+   "effects": {},
+   "added": [
+    {
+     "name": "Decrease ATK SPD",
+     "type": "Debuff",
+     "self": false,
+     "aoe": false,
+     "chance": 30,
+     "quantity": 2
+    }
+   ]
+  },
+  "2425": {
+   "monster": "Beast Rider (luz)",
+   "print": "6ccfbaa3",
+   "_": "Revisión completa de habilidades (2026-12-12): forma sin la bestia: baja la VEL 2 turnos con el 30 % (los datos no traían ningún efecto).",
+   "effects": {},
+   "added": [
+    {
+     "name": "Decrease ATK SPD",
+     "type": "Debuff",
+     "self": false,
+     "aoe": false,
+     "chance": 30,
+     "quantity": 2
+    }
+   ]
+  },
+  "2426": {
+   "monster": "Beast Rider (oscuridad)",
+   "print": "6ccfbaa3",
+   "_": "Revisión completa de habilidades (2026-12-12): forma sin la bestia: baja la VEL 2 turnos con el 30 % (los datos no traían ningún efecto).",
+   "effects": {},
+   "added": [
+    {
+     "name": "Decrease ATK SPD",
+     "type": "Debuff",
+     "self": false,
+     "aoe": false,
+     "chance": 30,
+     "quantity": 2
+    }
+   ]
+  },
+  "2427": {
+   "monster": "Beast Rider (agua)",
+   "print": "08e7b8fc",
+   "_": "Revisión completa de habilidades (2026-12-12): forma sin la bestia: −25 % de barra al enemigo y +25 % propia por cada debuff del objetivo (los datos no traían ningún efecto).",
+   "effects": {},
+   "added": [
+    {
+     "name": "Decrease ATB",
+     "type": "Neutral",
+     "self": false,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 25,
+     "note": "for each harmful effect granted on the target"
+    },
+    {
+     "name": "Increase ATB",
+     "type": "Neutral",
+     "self": true,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 25,
+     "note": "for each harmful effect granted on the target"
+    }
+   ]
+  },
+  "2428": {
+   "monster": "Beast Rider (fuego)",
+   "print": "08e7b8fc",
+   "_": "Revisión completa de habilidades (2026-12-12): forma sin la bestia: −25 % de barra al enemigo y +25 % propia por cada debuff del objetivo (los datos no traían ningún efecto).",
+   "effects": {},
+   "added": [
+    {
+     "name": "Decrease ATB",
+     "type": "Neutral",
+     "self": false,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 25,
+     "note": "for each harmful effect granted on the target"
+    },
+    {
+     "name": "Increase ATB",
+     "type": "Neutral",
+     "self": true,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 25,
+     "note": "for each harmful effect granted on the target"
+    }
+   ]
+  },
+  "2429": {
+   "monster": "Beast Rider (viento)",
+   "print": "9a2d275f",
+   "_": "Revisión completa de habilidades (2026-12-12): forma sin la bestia: +15 % de daño por cada debuff del objetivo (los datos no traían ningún efecto).",
+   "effects": {},
+   "added": [
+    {
+     "name": "Debuff Bonus Damage",
+     "type": "Neutral",
+     "self": false,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 15
+    }
+   ]
+  },
+  "2430": {
+   "monster": "Beast Rider (luz)",
+   "print": "9a2d275f",
+   "_": "Revisión completa de habilidades (2026-12-12): forma sin la bestia: +15 % de daño por cada debuff del objetivo (los datos no traían ningún efecto).",
+   "effects": {},
+   "added": [
+    {
+     "name": "Debuff Bonus Damage",
+     "type": "Neutral",
+     "self": false,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 15
+    }
+   ]
+  },
+  "2431": {
+   "monster": "Beast Rider (oscuridad)",
+   "print": "08e7b8fc",
+   "_": "Revisión completa de habilidades (2026-12-12): forma sin la bestia: −25 % de barra al enemigo y +25 % propia por cada debuff del objetivo (los datos no traían ningún efecto).",
+   "effects": {},
+   "added": [
+    {
+     "name": "Decrease ATB",
+     "type": "Neutral",
+     "self": false,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 25,
+     "note": "for each harmful effect granted on the target"
+    },
+    {
+     "name": "Increase ATB",
+     "type": "Neutral",
+     "self": true,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 25,
+     "note": "for each harmful effect granted on the target"
+    }
+   ]
+  },
   "2648": {
    "monster": "Varus (oscuridad)",
    "print": "f2bbea7f",
@@ -1387,6 +2808,27 @@
      "chance": 0,
      "quantity": 1,
      "onCrit": true
+    }
+   ]
+  },
+  "2649": {
+   "monster": "Kahn (agua, 2.º despertar)",
+   "print": "ac192d7c",
+   "_": "Respuesta del usuario (2026-12-12): la barra sube por todos los debuffs que tenga el objetivo, no solo por los que pone la habilidad.",
+   "effects": {
+    "Increase ATB": {
+     "remove": true
+    }
+   },
+   "added": [
+    {
+     "name": "Increase ATB",
+     "type": "Neutral",
+     "self": true,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 30,
+     "note": "for each harmful effect granted on the target"
     }
    ]
   },
@@ -1417,6 +2859,26 @@
     }
    }
   },
+  "2707": {
+   "monster": "Hongyeon (fuego)",
+   "print": "90595397",
+   "_": "Revisión completa de habilidades (2026-12-12): 1 turno, como en Yeonhwa.",
+   "effects": {
+    "Decrease ATK": {
+     "quantity": 1
+    }
+   }
+  },
+  "2709": {
+   "monster": "Dongbaek (luz)",
+   "print": "84dbe3bc",
+   "_": "Revisión completa de habilidades (2026-12-12): a todos, como en Yeonhwa.",
+   "effects": {
+    "Decrease ATK": {
+     "aoe": true
+    }
+   }
+  },
   "2730": {
    "monster": "RYU (agua)",
    "print": "4f5c0507",
@@ -1441,6 +2903,26 @@
    "effects": {
     "Remove Buff": {
      "chance": 20
+    }
+   }
+  },
+  "2753": {
+   "monster": "M. BISON (fuego)",
+   "print": "3483eec7",
+   "_": "Revisión completa de habilidades (2026-12-12): se cura un % del daño hecho (robar vida, como la S1 de Sieq), no del HP máximo.",
+   "effects": {
+    "Heal": {
+     "name": "Self-Heal"
+    }
+   }
+  },
+  "2755": {
+   "monster": "M. BISON (luz)",
+   "print": "d48754db",
+   "_": "Revisión completa de habilidades (2026-12-12): se cura un % del daño hecho (robar vida, como la S1 de Sieq), no del HP máximo.",
+   "effects": {
+    "Heal": {
+     "name": "Self-Heal"
     }
    }
   },
@@ -1502,9 +2984,11 @@
   "2813": {
    "monster": "Bernadotte (fuego)",
    "print": "3cc63818",
+   "_": "Revisión completa de habilidades (2026-12-12): quita 1 buff, como RYU.",
    "effects": {
     "Remove Buff": {
-     "chance": 20
+     "chance": 20,
+     "quantity": 1
     }
    }
   },
@@ -1514,6 +2998,26 @@
    "effects": {
     "Remove Buff": {
      "self": false
+    }
+   }
+  },
+  "2821": {
+   "monster": "Karnal (fuego)",
+   "print": "3483eec7",
+   "_": "Revisión completa de habilidades (2026-12-12): se cura un % del daño hecho (robar vida, como la S1 de Sieq), no del HP máximo.",
+   "effects": {
+    "Heal": {
+     "name": "Self-Heal"
+    }
+   }
+  },
+  "2823": {
+   "monster": "Craig (luz)",
+   "print": "3483eec7",
+   "_": "Revisión completa de habilidades (2026-12-12): se cura un % del daño hecho (robar vida, como la S1 de Sieq), no del HP máximo.",
+   "effects": {
+    "Heal": {
+     "name": "Self-Heal"
     }
    }
   },
@@ -1538,6 +3042,19 @@
     },
     "Debuff Bonus Damage": {
      "quantity": 50
+    }
+   }
+  },
+  "2985": {
+   "monster": "Lala and Friends (fuego, 2.º despertar)",
+   "print": "9f816596",
+   "_": "Revisión completa de habilidades (2026-12-12): cura 20 % y quita 1 buff.",
+   "effects": {
+    "Heal": {
+     "quantity": 20
+    },
+    "Remove Buff": {
+     "quantity": 1
     }
    }
   },
@@ -1656,11 +3173,23 @@
   "3020": {
    "monster": "Sath (fuego)",
    "print": "6662b45a",
+   "_": "Revisión completa de habilidades (2026-12-12): crítico seguro contra quien tiene el 30 % de vida o menos, como en la versión sin 2.º despertar.",
    "effects": {
     "Continuous DMG": {
      "quantity": 2
     }
-   }
+   },
+   "added": [
+    {
+     "name": "Guaranteed Critical Hit",
+     "type": "Neutral",
+     "self": false,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 0,
+     "note": "Enemy's HP is lower than 30%"
+    }
+   ]
   },
   "3028": {
    "monster": "Thrain (oscuridad, 2.º despertar)",
@@ -1702,16 +3231,9 @@
   "3078": {
    "monster": "Seimei (luz)",
    "print": "29ae8293",
+   "_": "Sin «Revive», como Shizuka de agua (usuario, 2026-12-12; antes «Revive 30 %», 2026-10-22): el aliado muerto usa una habilidad y vuelve a morir; no revive.",
    "effects": {},
    "added": [
-    {
-     "name": "Revive",
-     "type": "Neutral",
-     "self": false,
-     "aoe": false,
-     "chance": 30,
-     "quantity": 0
-    },
     {
      "name": "Reduce Cooltime",
      "type": "Neutral",
@@ -1734,9 +3256,23 @@
   "3100": {
    "monster": "Haegang (agua)",
    "print": "466f9b45",
+   "_": "Revisión completa de habilidades (2026-12-12): los dos efectos son al 75 %.",
    "effects": {
     "Remove Buff": {
      "chance": 75
+    },
+    "Increase Glancing Hit Chance": {
+     "chance": 75
+    }
+   }
+  },
+  "3106": {
+   "monster": "Ellena (agua, 2.º despertar)",
+   "print": "f7576643",
+   "_": "Revisión completa de habilidades (2026-12-12): la barra es la suya.",
+   "effects": {
+    "Increase ATB": {
+     "self": true
     }
    }
   },
@@ -1749,12 +3285,56 @@
     }
    }
   },
+  "3115": {
+   "monster": "Jumaline (oscuridad, 2.º despertar)",
+   "print": "b08fd551",
+   "_": "Revisión completa de habilidades (2026-12-12): el buff de CRI y la cura son propios.",
+   "effects": {
+    "Increase CRI Rate": {
+     "self": true
+    },
+    "Self-Heal": {
+     "aoe": false,
+     "self": true
+    }
+   }
+  },
   "3143": {
    "monster": "Coco (fuego)",
    "print": "8ed27091",
    "effects": {
     "Counter": {
      "self": true
+    }
+   }
+  },
+  "3153": {
+   "monster": "John (fuego)",
+   "print": "58faf3dd",
+   "_": "Revisión completa de habilidades (2026-12-12): los dos efectos son al 75 %.",
+   "effects": {
+    "Increase Cooltime": {
+     "chance": 75
+    }
+   }
+  },
+  "3154": {
+   "monster": "Oliver (viento)",
+   "print": "58faf3dd",
+   "_": "Revisión completa de habilidades (2026-12-12): los dos efectos son al 75 %.",
+   "effects": {
+    "Increase Cooltime": {
+     "chance": 75
+    }
+   }
+  },
+  "3155": {
+   "monster": "Daniel (luz)",
+   "print": "4484e047",
+   "_": "Revisión completa de habilidades (2026-12-12): los dos efectos son al 75 %.",
+   "effects": {
+    "Increase Cooltime": {
+     "chance": 75
     }
    }
   },
@@ -1800,8 +3380,73 @@
   "3183": {
    "monster": "Craka / Hell Lady (oscuridad)",
    "print": "bc27a5e2",
+   "_": "Revisión completa de habilidades (2026-12-12): roba 1 buff por golpe.",
    "effects": {
     "Increase ATB": {
+     "self": true
+    },
+    "Steal Buff": {
+     "quantity": 1
+    }
+   }
+  },
+  "3194": {
+   "monster": "Totemist (agua)",
+   "print": "3549fc82",
+   "_": "Revisión completa de habilidades (2026-12-12): «15 % each for 2 turns» es Recuperación 2 turnos.",
+   "effects": {
+    "Heal": {
+     "name": "Recovery",
+     "quantity": 2
+    }
+   }
+  },
+  "3214": {
+   "monster": "Aaliyah (agua)",
+   "print": "3549fc82",
+   "_": "Revisión completa de habilidades (2026-12-12): «15 % each for 2 turns» es Recuperación 2 turnos.",
+   "effects": {
+    "Heal": {
+     "name": "Recovery",
+     "quantity": 2
+    }
+   }
+  },
+  "3255": {
+   "monster": "Susan (agua)",
+   "print": "db4adb59",
+   "_": "Revisión completa de habilidades (2026-12-12): 2 turnos (3 solo con GREAT, que no se simula).",
+   "effects": {
+    "Decrease ATK": {
+     "quantity": 2
+    },
+    "Decrease DEF": {
+     "quantity": 2
+    }
+   }
+  },
+  "3259": {
+   "monster": "Deborah (oscuridad)",
+   "print": "db4adb59",
+   "_": "Revisión completa de habilidades (2026-12-12): 2 turnos (3 solo con GREAT, que no se simula).",
+   "effects": {
+    "Decrease ATK": {
+     "quantity": 2
+    },
+    "Decrease DEF": {
+     "quantity": 2
+    }
+   }
+  },
+  "3276": {
+   "monster": "Kai'en (fuego, 2.º despertar)",
+   "print": "c441812f",
+   "_": "Revisión completa de habilidades (2026-12-12): la DEF y la Inmunidad son propias.",
+   "effects": {
+    "Increase DEF": {
+     "self": true
+    },
+    "Immunity": {
      "self": true
     }
    }
@@ -1815,6 +3460,27 @@
      "quantity": 20
     }
    }
+  },
+  "3299": {
+   "monster": "Gina (oscuridad, 2.º despertar)",
+   "print": "2b080005",
+   "_": "Revisión completa de habilidades (2026-12-12): el sueño es solo del último golpe.",
+   "effects": {
+    "Sleep": {
+     "remove": true
+    }
+   },
+   "added": [
+    {
+     "name": "Sleep",
+     "type": "Debuff",
+     "self": false,
+     "aoe": true,
+     "chance": 60,
+     "quantity": 1,
+     "note": "Last hit"
+    }
+   ]
   },
   "3344": {
    "monster": "Birman (agua)",
@@ -1978,6 +3644,36 @@
     }
    ]
   },
+  "3388": {
+   "monster": "Pure Vanilla Cookie (fuego)",
+   "print": "a5e02e92",
+   "_": "Revisión completa de habilidades (2026-12-12): escudo 2 turnos, como en la de luz (el 15 era la cura).",
+   "effects": {
+    "Shield": {
+     "quantity": 2
+    }
+   }
+  },
+  "3389": {
+   "monster": "Pure Vanilla Cookie (viento)",
+   "print": "a5e02e92",
+   "_": "Revisión completa de habilidades (2026-12-12): escudo 2 turnos, como en la de luz (el 15 era la cura).",
+   "effects": {
+    "Shield": {
+     "quantity": 2
+    }
+   }
+  },
+  "3408": {
+   "monster": "Hollyberry Cookie (fuego)",
+   "print": "a17ee011",
+   "_": "Revisión completa de habilidades (2026-12-12): como en Alice (el 30 no son turnos).",
+   "effects": {
+    "Decrease ATK SPD": {
+     "quantity": 1
+    }
+   }
+  },
   "3409": {
    "monster": "Hollyberry Cookie (viento)",
    "print": "1ace7245",
@@ -1986,6 +3682,69 @@
      "quantity": 3
     }
    }
+  },
+  "3418": {
+   "monster": "Espresso Cookie (agua)",
+   "print": "345c51ff",
+   "_": "Revisión completa de habilidades (2026-12-12): congelar es del golpe de más (el último), con el 75 % una vez.",
+   "effects": {
+    "Freeze": {
+     "remove": true
+    }
+   },
+   "added": [
+    {
+     "name": "Freeze",
+     "type": "Debuff",
+     "self": false,
+     "aoe": true,
+     "chance": 75,
+     "quantity": 1,
+     "note": "Last hit"
+    }
+   ]
+  },
+  "3420": {
+   "monster": "Espresso Cookie (viento)",
+   "print": "132cf948",
+   "_": "Revisión completa de habilidades (2026-12-12): aturdir es del golpe de más (el último), con el 75 % una vez.",
+   "effects": {
+    "Stun": {
+     "remove": true
+    }
+   },
+   "added": [
+    {
+     "name": "Stun",
+     "type": "Debuff",
+     "self": false,
+     "aoe": true,
+     "chance": 75,
+     "quantity": 1,
+     "note": "Last hit"
+    }
+   ]
+  },
+  "3422": {
+   "monster": "Espresso Cookie (oscuridad)",
+   "print": "132cf948",
+   "_": "Revisión completa de habilidades (2026-12-12): aturdir es del golpe de más (el último), con el 75 % una vez.",
+   "effects": {
+    "Stun": {
+     "remove": true
+    }
+   },
+   "added": [
+    {
+     "name": "Stun",
+     "type": "Debuff",
+     "self": false,
+     "aoe": true,
+     "chance": 75,
+     "quantity": 1,
+     "note": "Last hit"
+    }
+   ]
   },
   "3427": {
    "monster": "Espresso Cookie (oscuridad)",
@@ -1998,6 +3757,56 @@
     },
     "Redistribute HP": {
      "remove": true
+    }
+   }
+  },
+  "3428": {
+   "monster": "Madeleine Cookie (agua)",
+   "print": "f50d83cd",
+   "_": "Revisión completa de habilidades (2026-12-12): el texto dice 50 % (el 30 es la cantidad).",
+   "effects": {
+    "Decrease ATB": {
+     "chance": 50
+    }
+   }
+  },
+  "3429": {
+   "monster": "Madeleine Cookie (fuego)",
+   "print": "f50d83cd",
+   "_": "Revisión completa de habilidades (2026-12-12): el texto dice 50 % (el 30 es la cantidad).",
+   "effects": {
+    "Decrease ATB": {
+     "chance": 50
+    }
+   }
+  },
+  "3430": {
+   "monster": "Madeleine Cookie (viento)",
+   "print": "f50d83cd",
+   "_": "Revisión completa de habilidades (2026-12-12): el texto dice 50 % (el 30 es la cantidad).",
+   "effects": {
+    "Decrease ATB": {
+     "chance": 50
+    }
+   }
+  },
+  "3431": {
+   "monster": "Madeleine Cookie (luz)",
+   "print": "f50d83cd",
+   "_": "Revisión completa de habilidades (2026-12-12): el texto dice 50 % (el 30 es la cantidad).",
+   "effects": {
+    "Decrease ATB": {
+     "chance": 50
+    }
+   }
+  },
+  "3432": {
+   "monster": "Madeleine Cookie (oscuridad)",
+   "print": "f50d83cd",
+   "_": "Revisión completa de habilidades (2026-12-12): el texto dice 50 % (el 30 es la cantidad).",
+   "effects": {
+    "Decrease ATB": {
+     "chance": 50
     }
    }
   },
@@ -2028,24 +3837,42 @@
   "3455": {
    "monster": "Lucia (fuego)",
    "print": "3939c22b",
+   "_": "Revisión completa de habilidades (2026-12-12): escudo 2 turnos, como en Ariana.",
    "effects": {
     "Heal": {
      "aoe": true
     },
     "Shield": {
-     "aoe": true
+     "aoe": true,
+     "quantity": 2
     }
    }
   },
   "3456": {
    "monster": "Angela (viento)",
    "print": "3939c22b",
+   "_": "Revisión completa de habilidades (2026-12-12): escudo 2 turnos, como en Ariana.",
    "effects": {
     "Heal": {
      "aoe": true
     },
     "Shield": {
+     "aoe": true,
+     "quantity": 2
+    }
+   }
+  },
+  "3457": {
+   "monster": "Pudding Princess (luz)",
+   "print": "3939c22b",
+   "_": "Revisión completa de habilidades (2026-12-12): a todos los aliados y escudo 2 turnos, como Lucia y Angela.",
+   "effects": {
+    "Heal": {
      "aoe": true
+    },
+    "Shield": {
+     "aoe": true,
+     "quantity": 2
     }
    }
   },
@@ -2071,12 +3898,157 @@
     }
    ]
   },
+  "3469": {
+   "monster": "Manon (agua)",
+   "print": "648ae26a",
+   "_": "Revisión completa de habilidades (2026-12-12): gana turno al momento, como Hollyberry Cookie.",
+   "effects": {},
+   "added": [
+    {
+     "name": "Additional Turn",
+     "type": "Neutral",
+     "self": true,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 1
+    }
+   ]
+  },
+  "3473": {
+   "monster": "Giselle (oscuridad)",
+   "print": "648ae26a",
+   "_": "Revisión completa de habilidades (2026-12-12): gana turno al momento, como Hollyberry Cookie.",
+   "effects": {},
+   "added": [
+    {
+     "name": "Additional Turn",
+     "type": "Neutral",
+     "self": true,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 1
+    }
+   ]
+  },
+  "3485": {
+   "monster": "Rosemary (agua)",
+   "print": "f98179ea",
+   "_": "Revisión completa de habilidades (2026-12-12): congelar es del golpe de más (el último), con el 75 % una vez.",
+   "effects": {
+    "Freeze": {
+     "remove": true
+    }
+   },
+   "added": [
+    {
+     "name": "Freeze",
+     "type": "Debuff",
+     "self": false,
+     "aoe": true,
+     "chance": 75,
+     "quantity": 1,
+     "note": "Last hit"
+    }
+   ]
+  },
+  "3487": {
+   "monster": "Chamomile (viento)",
+   "print": "c50bf9d3",
+   "_": "Revisión completa de habilidades (2026-12-12): aturdir es del golpe de más (el último), con el 75 % una vez.",
+   "effects": {
+    "Stun": {
+     "remove": true
+    }
+   },
+   "added": [
+    {
+     "name": "Stun",
+     "type": "Debuff",
+     "self": false,
+     "aoe": true,
+     "chance": 75,
+     "quantity": 1,
+     "note": "Last hit"
+    }
+   ]
+  },
+  "3489": {
+   "monster": "Lavender (oscuridad)",
+   "print": "c50bf9d3",
+   "_": "Revisión completa de habilidades (2026-12-12): aturdir es del golpe de más (el último), con el 75 % una vez.",
+   "effects": {
+    "Stun": {
+     "remove": true
+    }
+   },
+   "added": [
+    {
+     "name": "Stun",
+     "type": "Debuff",
+     "self": false,
+     "aoe": true,
+     "chance": 75,
+     "quantity": 1,
+     "note": "Last hit"
+    }
+   ]
+  },
   "3494": {
    "monster": "Lavender (oscuridad)",
    "print": "31b6be4d",
    "effects": {
     "Redistribute HP": {
      "remove": true
+    }
+   }
+  },
+  "3495": {
+   "monster": "Ganache (agua)",
+   "print": "f50d83cd",
+   "_": "Revisión completa de habilidades (2026-12-12): el texto dice 50 % (el 30 es la cantidad).",
+   "effects": {
+    "Decrease ATB": {
+     "chance": 50
+    }
+   }
+  },
+  "3496": {
+   "monster": "Pavé (fuego)",
+   "print": "f50d83cd",
+   "_": "Revisión completa de habilidades (2026-12-12): el texto dice 50 % (el 30 es la cantidad).",
+   "effects": {
+    "Decrease ATB": {
+     "chance": 50
+    }
+   }
+  },
+  "3497": {
+   "monster": "Praline (viento)",
+   "print": "f50d83cd",
+   "_": "Revisión completa de habilidades (2026-12-12): el texto dice 50 % (el 30 es la cantidad).",
+   "effects": {
+    "Decrease ATB": {
+     "chance": 50
+    }
+   }
+  },
+  "3498": {
+   "monster": "Fudge (luz)",
+   "print": "f50d83cd",
+   "_": "Revisión completa de habilidades (2026-12-12): el texto dice 50 % (el 30 es la cantidad).",
+   "effects": {
+    "Decrease ATB": {
+     "chance": 50
+    }
+   }
+  },
+  "3499": {
+   "monster": "Truffle (oscuridad)",
+   "print": "f50d83cd",
+   "_": "Revisión completa de habilidades (2026-12-12): el texto dice 50 % (el 30 es la cantidad).",
+   "effects": {
+    "Decrease ATB": {
+     "chance": 50
     }
    }
   },
@@ -2101,6 +4073,16 @@
     },
     "Unrecoverable": {
      "chance": 70
+    }
+   }
+  },
+  "3509": {
+   "monster": "Truffle (oscuridad)",
+   "print": "dd40b8f0",
+   "_": "Revisión completa de habilidades (2026-12-12): el efecto venía dos veces.",
+   "effects": {
+    "Decrease ATB#2": {
+     "remove": true
     }
    }
   },
@@ -2135,6 +4117,26 @@
     }
    ]
   },
+  "3571": {
+   "monster": "Altaïr (luz)",
+   "print": "07f416f9",
+   "_": "Revisión completa de habilidades (2026-12-12): Contraataque 2 turnos.",
+   "effects": {
+    "Counter": {
+     "quantity": 2
+    }
+   }
+  },
+  "3578": {
+   "monster": "Ezio (agua)",
+   "print": "07f416f9",
+   "_": "Revisión completa de habilidades (2026-12-12): Contraataque 2 turnos.",
+   "effects": {
+    "Counter": {
+     "quantity": 2
+    }
+   }
+  },
   "3579": {
    "monster": "Ezio (fuego)",
    "print": "97b5d006",
@@ -2149,6 +4151,16 @@
    "print": "97b5d006",
    "effects": {
     "Decrease DEF": {
+     "quantity": 2
+    }
+   }
+  },
+  "3581": {
+   "monster": "Ezio (luz)",
+   "print": "07f416f9",
+   "_": "Revisión completa de habilidades (2026-12-12): Contraataque 2 turnos.",
+   "effects": {
+    "Counter": {
      "quantity": 2
     }
    }
@@ -2177,30 +4189,49 @@
   "3593": {
    "monster": "Bayek (Agua)",
    "print": "3039d6c4",
+   "_": "Revisión completa de habilidades (2026-12-12): su barra sube lo que baja la del enemigo (como Omar), sin 25 fijos de más.",
    "effects": {
     "Increase ATB": {
-     "self": true
+     "remove": true
     }
    }
   },
   "3596": {
    "monster": "Bayek (Luz)",
    "print": "3039d6c4",
+   "_": "Revisión completa de habilidades (2026-12-12): su barra sube lo que baja la del enemigo (como Omar), sin 25 fijos de más.",
    "effects": {
     "Increase ATB": {
-     "self": true
+     "remove": true
     }
    }
   },
   "3609": {
    "monster": "Kassandra (fuego)",
    "print": "3c411607",
+   "_": "Revisión completa de habilidades (2026-12-12): más daño por buff propio y −1 de recarga al matar, como Federica.",
    "effects": {},
    "added": [
     {
      "name": "Ignore DEF",
      "type": "Neutral",
      "self": false,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 0
+    },
+    {
+     "name": "Increase Damage",
+     "type": "Neutral",
+     "self": false,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 0
+    },
+    {
+     "name": "Reduce Cooltime",
+     "type": "Neutral",
+     "self": true,
      "aoe": false,
      "chance": 0,
      "quantity": 0
@@ -2210,6 +4241,7 @@
   "3610": {
    "monster": "Kassandra (viento)",
    "print": "3c411607",
+   "_": "Revisión completa de habilidades (2026-12-12): más daño por buff propio y −1 de recarga al matar, como Federica.",
    "effects": {},
    "added": [
     {
@@ -2219,18 +4251,51 @@
      "aoe": false,
      "chance": 0,
      "quantity": 0
+    },
+    {
+     "name": "Increase Damage",
+     "type": "Neutral",
+     "self": false,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 0
+    },
+    {
+     "name": "Reduce Cooltime",
+     "type": "Neutral",
+     "self": true,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 0
     }
    ]
   },
   "3612": {
    "monster": "Kassandra (oscuridad)",
    "print": "3c411607",
+   "_": "Revisión completa de habilidades (2026-12-12): más daño por buff propio y −1 de recarga al matar, como Federica.",
    "effects": {},
    "added": [
     {
      "name": "Ignore DEF",
      "type": "Neutral",
      "self": false,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 0
+    },
+    {
+     "name": "Increase Damage",
+     "type": "Neutral",
+     "self": false,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 0
+    },
+    {
+     "name": "Reduce Cooltime",
+     "type": "Neutral",
+     "self": true,
      "aoe": false,
      "chance": 0,
      "quantity": 0
@@ -2249,11 +4314,68 @@
   "3676": {
    "monster": "Frederic (luz)",
    "print": "4f21f38f",
+   "_": "Revisión completa de habilidades (2026-12-12): Amenaza durante 2 ataques.",
    "effects": {
     "Counter": {
      "self": false
+    },
+    "Threat": {
+     "quantity": 2
     }
    }
+  },
+  "3683": {
+   "monster": "Lionel (agua)",
+   "print": "a747fe26",
+   "_": "Revisión completa de habilidades (2026-12-12): Amenaza durante 2 ataques.",
+   "effects": {
+    "Threat": {
+     "quantity": 2
+    }
+   }
+  },
+  "3686": {
+   "monster": "Ian (luz)",
+   "print": "a747fe26",
+   "_": "Revisión completa de habilidades (2026-12-12): Amenaza durante 2 ataques.",
+   "effects": {
+    "Threat": {
+     "quantity": 2
+    }
+   }
+  },
+  "3688": {
+   "monster": "Lionel (agua)",
+   "print": "a27f22a2",
+   "_": "Revisión completa de habilidades (2026-12-12): la barra al aliado con más barra y el ATQ al segundo, como Ezio de agua.",
+   "effects": {
+    "Increase ATB": {
+     "remove": true
+    },
+    "Increase ATK": {
+     "remove": true
+    }
+   },
+   "added": [
+    {
+     "name": "Increase ATB",
+     "type": "Neutral",
+     "self": false,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 25,
+     "note": "Ally with highest Attack Bar"
+    },
+    {
+     "name": "Increase ATK",
+     "type": "Buff",
+     "self": false,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 2,
+     "note": "Aly with second highest Attack Bar"
+    }
+   ]
   },
   "3691": {
    "monster": "Ian (luz)",
@@ -2402,11 +4524,31 @@
     }
    }
   },
+  "3770": {
+   "monster": "Chakra (viento)",
+   "print": "70cd3e00",
+   "_": "Revisión completa de habilidades (2026-12-12): la VEL la da el estado Tronador (el 100 no son turnos).",
+   "effects": {
+    "Increase ATK SPD": {
+     "remove": true
+    }
+   }
+  },
   "3785": {
    "monster": "Chakra (viento, Tronador)",
    "print": "f33a828e",
    "effects": {
     "Reduce Cooltime": {
+     "remove": true
+    }
+   }
+  },
+  "3790": {
+   "monster": "Chakra (viento)",
+   "print": "00c5b9eb",
+   "_": "Revisión completa de habilidades (2026-12-12): la VEL la da el estado Tronador (el 100 no son turnos).",
+   "effects": {
+    "Increase ATK SPD": {
      "remove": true
     }
    }
@@ -2466,6 +4608,26 @@
    },
    "hits": 3
   },
+  "3798": {
+   "monster": "Mayasura (agua)",
+   "print": "efba51c9",
+   "_": "Revisión completa de habilidades (2026-12-12): la barra es la suya, como Danu (usuario, 2026-11-01).",
+   "effects": {
+    "Increase ATB": {
+     "self": true
+    }
+   }
+  },
+  "3799": {
+   "monster": "Varuna (fuego)",
+   "print": "efba51c9",
+   "_": "Revisión completa de habilidades (2026-12-12): la barra es la suya, como Danu (usuario, 2026-11-01).",
+   "effects": {
+    "Increase ATB": {
+     "self": true
+    }
+   }
+  },
   "3800": {
    "monster": "Usha (viento)",
    "print": "4b8badee",
@@ -2491,6 +4653,16 @@
    "effects": {
     "Continuous DMG": {
      "aoe": true
+    }
+   }
+  },
+  "3804": {
+   "monster": "Varuna (fuego)",
+   "print": "b9d9e281",
+   "_": "Revisión completa de habilidades (2026-12-12): +1 turno de recarga.",
+   "effects": {
+    "Increase Cooltime": {
+     "quantity": 1
     }
    }
   },
@@ -2572,6 +4744,22 @@
     }
    }
   },
+  "4051": {
+   "monster": "Baretta (fuego)",
+   "print": "812a9e2c",
+   "_": "Revisión completa de habilidades (2026-12-12): deja la barra a 0.",
+   "effects": {},
+   "added": [
+    {
+     "name": "Decrease ATB",
+     "type": "Neutral",
+     "self": false,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 100
+    }
+   ]
+  },
   "4056": {
    "monster": "Karuel and Lanoah (fuego)",
    "print": "4d660411",
@@ -2589,6 +4777,27 @@
      "name": "Cleanse"
     }
    }
+  },
+  "4101": {
+   "monster": "Geralt (oscuridad)",
+   "print": "3d59d59c",
+   "_": "Revisión completa de habilidades (2026-12-12): no alarga los efectos de incapacidad, como Valdemar.",
+   "effects": {
+    "Increase Debuff Duration": {
+     "remove": true
+    }
+   },
+   "added": [
+    {
+     "name": "Increase Debuff Duration",
+     "type": "Neutral",
+     "self": false,
+     "aoe": false,
+     "chance": 50,
+     "quantity": 1,
+     "note": "excluding inability effects"
+    }
+   ]
   },
   "4123": {
    "monster": "Yennefer (fuego)",
@@ -2617,6 +4826,34 @@
     }
    }
   },
+  "4127": {
+   "monster": "Yennefer (agua)",
+   "print": "29875498",
+   "_": "Respuesta del usuario (2026-12-12): la barra sube por los debuffs de todos los enemigos, como en Fern de fuego.",
+   "effects": {
+    "Increase ATB": {
+     "remove": true
+    }
+   },
+   "added": [
+    {
+     "name": "Increase ATB",
+     "type": "Neutral",
+     "self": true,
+     "aoe": false,
+     "chance": 100,
+     "quantity": 15,
+     "note": "for each harmful effect granted on the enemies after the attack"
+    }
+   ]
+  },
+  "4129": {
+   "monster": "Yennefer (viento)",
+   "print": "447fcff2",
+   "_": "Revisión completa de habilidades (2026-12-12): un solo golpe, como Hexarina.",
+   "effects": {},
+   "hits": 1
+  },
   "4131": {
    "monster": "Yennefer (oscuridad)",
    "print": "f8931587",
@@ -2635,6 +4872,26 @@
     }
    }
   },
+  "4138": {
+   "monster": "Triss (fuego)",
+   "print": "2b09f81d",
+   "_": "Revisión completa de habilidades (2026-12-12): 80 % de base.",
+   "effects": {
+    "Stun": {
+     "chance": 80
+    }
+   }
+  },
+  "4141": {
+   "monster": "Triss (oscuridad)",
+   "print": "2b09f81d",
+   "_": "Revisión completa de habilidades (2026-12-12): 80 % de base.",
+   "effects": {
+    "Stun": {
+     "chance": 80
+    }
+   }
+  },
   "4239": {
    "monster": "Hilda",
    "print": "abf80058",
@@ -2644,12 +4901,53 @@
     }
    }
   },
+  "4240": {
+   "monster": "Johanna (agua)",
+   "print": "29875498",
+   "_": "Respuesta del usuario (2026-12-12): la barra sube por los debuffs de todos los enemigos, como en Fern de fuego.",
+   "effects": {
+    "Increase ATB": {
+     "remove": true
+    }
+   },
+   "added": [
+    {
+     "name": "Increase ATB",
+     "type": "Neutral",
+     "self": true,
+     "aoe": false,
+     "chance": 100,
+     "quantity": 15,
+     "note": "for each harmful effect granted on the enemies after the attack"
+    }
+   ]
+  },
   "4244": {
    "monster": "Hilda (oscuridad)",
    "print": "482d5b2c",
    "effects": {
     "Silence": {
      "chance": 70
+    }
+   }
+  },
+  "4251": {
+   "monster": "Enshia (fuego)",
+   "print": "2b09f81d",
+   "_": "Revisión completa de habilidades (2026-12-12): 80 % de base.",
+   "effects": {
+    "Stun": {
+     "chance": 80
+    }
+   }
+  },
+  "4254": {
+   "monster": "Celestara (oscuridad)",
+   "print": "2b09f81d",
+   "_": "Revisión completa de habilidades (2026-12-12): 80 % de base.",
+   "effects": {
+    "Stun": {
+     "chance": 80
     }
    }
   },
@@ -2730,6 +5028,16 @@
     }
    }
   },
+  "4480": {
+   "monster": "Drakar (oscuridad)",
+   "print": "57e39c8a",
+   "_": "Revisión completa de habilidades (2026-12-12): se cura el 50 % del daño hecho, como Deragron.",
+   "effects": {
+    "Recovery": {
+     "name": "Self-Heal"
+    }
+   }
+  },
   "4485": {
    "monster": "Drakar (oscuridad)",
    "print": "d8afb97d",
@@ -2740,9 +5048,33 @@
     }
    }
   },
+  "4521": {
+   "monster": "Rick (viento)",
+   "print": "41a08c21",
+   "_": "Revisión completa de habilidades (2026-12-12): destruye el 100 % del daño.",
+   "effects": {
+    "Destroy HP": {
+     "quantity": 100
+    }
+   }
+  },
+  "4526": {
+   "monster": "Rick (viento)",
+   "print": "1d5864d9",
+   "_": "Revisión completa de habilidades (2026-12-12): ataque a un solo enemigo, como Yuji Itadori. SWARFARM ya lo trae así desde diciembre de 2026 (skill actualizar-juego, 2026-12-12): se conserva, con la huella nueva, por las cachés antiguas.",
+   "effects": {
+    "Remove Buff": {
+     "aoe": false
+    },
+    "Absorb ATB": {
+     "aoe": false
+    }
+   }
+  },
   "4528": {
    "monster": "Rick (oscuridad)",
-   "print": "04b2867d",
+   "print": "cc92d55a",
+   "_": "SWARFARM ya lo trae así desde diciembre de 2026 (skill actualizar-juego, 2026-12-12): se conserva, con la huella nueva, por las cachés antiguas.",
    "effects": {},
    "hits": 4
   },
@@ -2847,9 +5179,13 @@
   "4668": {
    "monster": "Tityus (fuego)",
    "print": "a2bcd52b",
+   "_": "Revisión completa de habilidades (2026-12-12): cura 15 %, como Elephas.",
    "effects": {
     "Provoke": {
      "chance": 50
+    },
+    "Heal": {
+     "quantity": 15
     }
    }
   },
@@ -2865,9 +5201,13 @@
   "4670": {
    "monster": "Hyllus (luz)",
    "print": "a2bcd52b",
+   "_": "Revisión completa de habilidades (2026-12-12): cura 15 %, como Elephas.",
    "effects": {
     "Provoke": {
      "chance": 50
+    },
+    "Heal": {
+     "quantity": 15
     }
    }
   },
@@ -2928,6 +5268,16 @@
     }
    }
   },
+  "4923": {
+   "monster": "Daimon (fuego)",
+   "print": "8ac90375",
+   "_": "Revisión completa de habilidades (2026-12-12): bloquea los buffs, como Heihachi.",
+   "effects": {
+    "Blocked Attack Bar Increasing Effects": {
+     "name": "Beneficial Effects Blocked"
+    }
+   }
+  },
   "4931": {
    "monster": "Kai (agua)",
    "print": "23fb3c2e",
@@ -2966,10 +5316,41 @@
     }
    ]
   },
+  "4963": {
+   "monster": "Duke (agua)",
+   "print": "261a7bdf",
+   "_": "Revisión completa de habilidades (2026-12-12): cura 15 %, como Paul Phoenix.",
+   "effects": {
+    "Heal": {
+     "quantity": 15
+    }
+   }
+  },
+  "4967": {
+   "monster": "Duke (oscuridad)",
+   "print": "96ba5c8e",
+   "_": "Revisión completa de habilidades (2026-12-12): cura 15 % y los efectos venían dos veces.",
+   "effects": {
+    "Heal#1": {
+     "quantity": 15
+    },
+    "Heal#2": {
+     "remove": true
+    },
+    "Decrease ATK SPD#2": {
+     "remove": true
+    }
+   }
+  },
   "5066": {
    "monster": "Aragorn (oscuridad)",
    "print": "8f782fe0",
-   "effects": {},
+   "_": "Revisión completa de habilidades (2026-12-12): +1 turno de recarga por golpe, como Night Fang.",
+   "effects": {
+    "Increase Cooltime": {
+     "quantity": 1
+    }
+   },
    "hits": 4
   },
   "5078": {
@@ -2994,6 +5375,17 @@
     }
    }
   },
+  "5137": {
+   "monster": "Tarq (agua, 2.º despertar)",
+   "print": "48cadda1",
+   "_": "Revisión completa de habilidades (2026-12-12): se cura el 30 % del daño hecho, como Sieq.",
+   "effects": {
+    "Heal": {
+     "name": "Self-Heal",
+     "chance": 0
+    }
+   }
+  },
   "5138": {
    "monster": "Sieq (fuego, 2.º despertar)",
    "print": "a7691b2d",
@@ -3015,9 +5407,43 @@
     }
    ]
   },
+  "5139": {
+   "monster": "Gamir (viento, 2.º despertar)",
+   "print": "48cadda1",
+   "_": "Revisión completa de habilidades (2026-12-12): se cura el 30 % del daño hecho, como Sieq.",
+   "effects": {
+    "Heal": {
+     "name": "Self-Heal",
+     "chance": 0
+    }
+   }
+  },
+  "5140": {
+   "monster": "Shamar (luz, 2.º despertar)",
+   "print": "48cadda1",
+   "_": "Revisión completa de habilidades (2026-12-12): se cura el 30 % del daño hecho, como Sieq.",
+   "effects": {
+    "Heal": {
+     "name": "Self-Heal",
+     "chance": 0
+    }
+   }
+  },
+  "5141": {
+   "monster": "Shumar (oscuridad, 2.º despertar)",
+   "print": "6bd3b890",
+   "_": "Revisión completa de habilidades (2026-12-12): se cura el 30 % del daño hecho, como Sieq.",
+   "effects": {
+    "Heal": {
+     "name": "Self-Heal",
+     "chance": 0
+    }
+   }
+  },
   "5172": {
    "monster": "Purian (agua)",
    "print": "203bdd36",
+   "_": "Revisión completa de habilidades (2026-12-12): el texto da un 50 % de Prob. CRI de más (el Daño CRI lo lee el motor del texto).",
    "effects": {},
    "added": [
     {
@@ -3028,6 +5454,14 @@
      "chance": 0,
      "quantity": 1,
      "onCrit": true
+    },
+    {
+     "name": "Increase Attack Critical Chance",
+     "type": "Neutral",
+     "self": true,
+     "aoe": false,
+     "chance": 0,
+     "quantity": 50
     }
    ]
   },

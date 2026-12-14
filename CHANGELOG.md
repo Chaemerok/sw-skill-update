@@ -1,5 +1,211 @@
 # Cambios / Changes
 
+## 25 · 2026-12-14
+
+166 fichas · 442 correcciones
+
+- Aaliyah (agua) (3214): corrección nueva
+- Abellio (agua) (2006): corrección nueva
+- Abellio (agua) (2016): corrección nueva
+- Abigail (agua) (2125): corrección nueva
+- Adrian (fuego) (1409): corrección nueva
+- Altaïr (luz) (3571): corrección nueva
+- Anduril (viento) (484): corrección nueva
+- Angela (viento) (3456): corrección cambiada
+- Aragorn (oscuridad) (5066): corrección cambiada
+- Ariel (agua) (1028): corrección nueva
+- Arnold (fuego) (704): corrección cambiada
+- Arnold (fuego) (694): corrección nueva
+- Asima (luz) (1112): corrección nueva
+- Baretta (fuego) (4051): corrección nueva
+- Bayek (Agua) (3593): corrección cambiada
+- Bayek (Luz) (3596): corrección cambiada
+- Beast Rider (agua) (2422): corrección nueva
+- Beast Rider (agua) (2427): corrección nueva
+- Beast Rider (fuego) (2423): corrección nueva
+- Beast Rider (fuego) (2428): corrección nueva
+- Beast Rider (luz) (2425): corrección nueva
+- Beast Rider (luz) (2430): corrección nueva
+- Beast Rider (oscuridad) (2426): corrección nueva
+- Beast Rider (oscuridad) (2431): corrección nueva
+- Beast Rider (viento) (2424): corrección nueva
+- Beast Rider (viento) (2429): corrección nueva
+- Bella (oscuridad) (2124): corrección nueva
+- Belladeon (luz, 2.º despertar) (2221): corrección nueva
+- Bering (oscuridad) (728): corrección nueva
+- Bernadotte (fuego) (2813): corrección cambiada
+- Beth (agua) (1109): corrección nueva
+- Brandia (fuego) (1210): corrección nueva
+- Celestara (oscuridad) (4254): corrección nueva
+- Ceres (fuego) (265): corrección nueva
+- Chakra (viento) (3770): corrección nueva
+- Chakra (viento) (3790): corrección nueva
+- Chamomile (viento) (3487): corrección nueva
+- Chloe (fuego) (382): corrección nueva
+- Christina (viento) (2122): corrección nueva
+- Cogma (fuego) (134): corrección nueva
+- Conrad (luz) (707): corrección nueva
+- Craig (luz) (2823): corrección nueva
+- Craka / Hell Lady (oscuridad) (3183): corrección cambiada
+- Daimon (fuego) (4923): corrección nueva
+- Daniel (luz) (3155): corrección nueva
+- Darion (luz) (209): corrección nueva
+- Deborah (oscuridad) (3259): corrección nueva
+- Dongbaek (luz) (2709): corrección nueva
+- Dover (luz) (727): corrección nueva
+- Drakar (oscuridad) (4480): corrección nueva
+- Druid (agua) (1996): corrección nueva
+- Druid (oscuridad) (2000): corrección nueva
+- Druid (viento) (1998): corrección nueva
+- Duke (agua) (4963): corrección nueva
+- Duke (oscuridad) (4967): corrección nueva
+- Eirgar (oscuridad) (2138): corrección nueva
+- Ellena (agua, 2.º despertar) (3106): corrección nueva
+- Emily (luz) (2128): corrección cambiada
+- Enshia (fuego) (4251): corrección nueva
+- Espresso Cookie (agua) (3418): corrección nueva
+- Espresso Cookie (oscuridad) (3422): corrección nueva
+- Espresso Cookie (viento) (3420): corrección nueva
+- Eva (luz) (857): corrección nueva
+- Ezio (agua) (3578): corrección nueva
+- Ezio (luz) (3581): corrección nueva
+- Fami (luz) (560): corrección nueva
+- Felleria (luz) (1989): corrección nueva
+- Figaro (luz) (712): corrección nueva
+- Frederic (luz) (3676): corrección cambiada
+- Fudge (luz) (3498): corrección nueva
+- Galleon (agua) (865): corrección nueva
+- Gamir (viento, 2.º despertar) (5139): corrección nueva
+- Ganache (agua) (3495): corrección nueva
+- Geralt (oscuridad) (4101): corrección nueva
+- Gina (oscuridad, 2.º despertar) (3299): corrección nueva
+- Giselle (oscuridad) (3473): corrección nueva
+- Guillaume (oscuridad) (837): corrección nueva
+- Guillaume (oscuridad) (840): corrección nueva
+- Haegang (agua) (3100): corrección cambiada
+- Hanra (oscuridad) (314): corrección nueva
+- Hollyberry Cookie (fuego) (3408): corrección nueva
+- Hongyeon (fuego) (2707): corrección nueva
+- Hwa (fuego) (887): corrección nueva
+- Hyllus (luz) (4670): corrección cambiada
+- Ian (luz) (3686): corrección nueva
+- Icares (oscuridad) (983): corrección nueva
+- Iona (luz) (1485): corrección nueva
+- Izaria (agua) (938): corrección nueva
+- Izaria (agua) (942): corrección nueva
+- Jean (fuego) (834): corrección nueva
+- Johanna (agua) (4240): corrección nueva
+- John (fuego) (3153): corrección nueva
+- Jojo (fuego) (709): corrección nueva
+- Julianne (luz) (1471): corrección nueva
+- Julien (viento) (836): corrección nueva
+- Julien (viento) (841): corrección nueva
+- Jumaline (oscuridad, 2.º despertar) (3115): corrección nueva
+- Jun (fuego) (1540): corrección nueva
+- Kahn (agua, 2.º despertar) (2649): corrección nueva
+- Kai'en (fuego, 2.º despertar) (3276): corrección nueva
+- Kai'en (fuego) (207): corrección nueva
+- Kaito (viento) (1531): corrección nueva
+- Kamiya (oscuridad) (804): corrección nueva
+- Karl (oscuridad) (1299): corrección nueva
+- Karnal (fuego) (2821): corrección nueva
+- Kassandra (fuego) (3609): corrección cambiada
+- Kassandra (oscuridad) (3612): corrección cambiada
+- Kassandra (viento) (3610): corrección cambiada
+- Kaz (agua) (1532): corrección nueva
+- Kumar (fuego) (1038): corrección nueva
+- Kunda (agua) (256): corrección nueva
+- Laima (luz) (1169): corrección nueva
+- Lala and Friends (fuego, 2.º despertar) (2985): corrección nueva
+- Lavender (oscuridad) (3489): corrección nueva
+- Lich / Antares (fuego) (759): corrección cambiada
+- Lich / Halphas (luz) (760): corrección cambiada
+- Lionel (agua) (3683): corrección nueva
+- Lionel (agua) (3688): corrección nueva
+- Louis (luz) (838): corrección nueva
+- Lucia (fuego) (3455): corrección cambiada
+- Luer (agua) (835): corrección nueva
+- Lushen (viento) (710): corrección nueva
+- M. BISON (fuego) (2753): corrección nueva
+- M. BISON (luz) (2755): corrección nueva
+- Madeleine Cookie (agua) (3428): corrección nueva
+- Madeleine Cookie (fuego) (3429): corrección nueva
+- Madeleine Cookie (luz) (3431): corrección nueva
+- Madeleine Cookie (oscuridad) (3432): corrección nueva
+- Madeleine Cookie (viento) (3430): corrección nueva
+- Magnum (luz) (2105): corrección nueva
+- Malaka (agua) (725): corrección nueva
+- Manannan (oscuridad) (1222): corrección nueva
+- Manon (agua) (3469): corrección nueva
+- Mav (viento) (609): corrección nueva
+- Mayasura (agua) (3798): corrección nueva
+- Mo Long (agua) (1461): corrección nueva
+- Narsha (luz) (2410): corrección nueva
+- Oberon (luz) (1451): corrección nueva
+- Okeanos (fuego) (1218): corrección nueva
+- Oliver (viento) (3154): corrección nueva
+- Pang (luz) (888): corrección nueva
+- Pater (oscuridad) (2010): corrección nueva
+- Pater (oscuridad) (2020): corrección nueva
+- Pavé (fuego) (3496): corrección nueva
+- Pirate Captain (oscuridad) (1567): corrección nueva
+- Pontos (luz) (1221): corrección nueva
+- Poseidon (agua) (1219): corrección nueva
+- Praline (viento) (3497): corrección nueva
+- Priz (luz) (58): corrección nueva
+- Pudding Princess (luz) (3457): corrección nueva
+- Pure Vanilla Cookie (fuego) (3388): corrección nueva
+- Pure Vanilla Cookie (viento) (3389): corrección nueva
+- Purian (agua) (5172): corrección cambiada
+- Qitian Dasheng (luz) (1139): corrección nueva
+- Rick (oscuridad) (4528): corrección cambiada
+- Rick (viento) (4521): corrección nueva
+- Rick (viento) (4526): corrección nueva
+- Rina (agua) (1524): corrección nueva
+- Roid (viento) (208): corrección nueva
+- Rosemary (agua) (3485): corrección nueva
+- Samurai (agua) (906): corrección nueva
+- Samurai (fuego) (904): corrección nueva
+- Samurai (luz) (908): corrección nueva
+- Samurai (oscuridad) (905): corrección nueva
+- Samurai (viento) (907): corrección nueva
+- Sath (fuego) (3020): corrección cambiada
+- Savannah (viento) (2409): corrección nueva
+- Seimei (luz) (3078): corrección cambiada
+- Shamar (luz, 2.º despertar) (5140): corrección nueva
+- Shren (luz) (463): corrección nueva
+- Shumar (oscuridad, 2.º despertar) (5141): corrección nueva
+- Shushu (luz) (132): corrección nueva
+- Sian (agua) (711): corrección nueva
+- Sige (oscuridad) (1539): corrección nueva
+- Sophia (viento) (861): corrección nueva
+- Surtr (fuego) (669): corrección nueva
+- Susan (agua) (3255): corrección nueva
+- Tantra (fuego) (252): corrección nueva
+- Taranys (viento) (2008): corrección nueva
+- Taranys (viento) (2018): corrección nueva
+- Tarq (agua, 2.º despertar) (5137): corrección nueva
+- Tatu (fuego) (162): corrección nueva
+- Taurus (viento) (726): corrección nueva
+- Tetra (agua) (795): corrección nueva
+- Tityus (fuego) (4668): corrección cambiada
+- Tosi (luz) (1530): corrección nueva
+- Totemist (agua) (3194): corrección nueva
+- Trevor (fuego) (1298): corrección nueva
+- Triss (fuego) (4138): corrección nueva
+- Triss (oscuridad) (4141): corrección nueva
+- Triton (viento) (1220): corrección nueva
+- Truffle (oscuridad) (3499): corrección nueva
+- Truffle (oscuridad) (3509): corrección nueva
+- Varuna (fuego) (3799): corrección nueva
+- Varuna (fuego) (3804): corrección nueva
+- Wei Shin (oscuridad) (368): corrección nueva
+- Woonhak (oscuridad) (649): corrección nueva
+- Yennefer (agua) (4127): corrección nueva
+- Yennefer (viento) (4129): corrección nueva
+- Zibrolta (fuego) (724): corrección nueva
+- Zibrolta (fuego) (729): corrección nueva
+
 ## 24 · 2026-11-28
 
 166 fichas · 263 correcciones
