@@ -1,5 +1,12 @@
 # Cambios / Changes
 
+## 26 · 2026-12-14
+
+166 fichas · 444 correcciones
+
+- Hadar (agua) (5482): corrección nueva
+- Thuban (oscuridad) (5476): corrección nueva
+
 ## 25 · 2026-12-14
 
 166 fichas · 442 correcciones

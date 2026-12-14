@@ -1,5 +1,5 @@
 {
- "dataVersion": 25,
+ "dataVersion": 26,
  "dataDate": "2026-12-14",
  "fixes": {
   "58": {
@@ -5555,6 +5555,40 @@
     "Harmful Effect Removal Blocked": {
      "chance": 100,
      "quantity": 1
+    }
+   }
+  },
+  "5476": {
+   "monster": "Thuban (oscuridad)",
+   "print": "e44831c9",
+   "_": "Monstruos nuevos (2026-12-14): SWARFARM no trae efectos; el texto es el de sus hermanas («remove 1 beneficial effect with a 50% chance. Afterwards, grants HP Recovery on yourself for 1 turn»).",
+   "effects": {},
+   "added": [
+    {
+     "name": "Remove Buff",
+     "type": "Neutral",
+     "self": false,
+     "aoe": false,
+     "chance": 50,
+     "quantity": 1
+    },
+    {
+     "name": "Recovery",
+     "type": "Buff",
+     "self": true,
+     "aoe": false,
+     "chance": 100,
+     "quantity": 1
+    }
+   ]
+  },
+  "5482": {
+   "monster": "Hadar (agua)",
+   "print": "723d96b6",
+   "_": "Monstruos nuevos (2026-12-14): «Removes all beneficial effects and harmful effects granted on yourself» no da probabilidad; SWARFARM pone un 10 %.",
+   "effects": {
+    "Cleanse": {
+     "chance": 100
     }
    }
   }
